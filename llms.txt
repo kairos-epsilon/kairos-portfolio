@@ -40,6 +40,7 @@
 
 ## ブログ
 - [Kairos ブログ](https://kairos-web.jp/blog/): ホームページ制作・システム開発・SEO・セキュリティ・業務効率化の話題。出典を確かめて公開しています
+- [Excelや紙の管理が限界かも？業務管理システムに移す判断の目安](https://kairos-web.jp/blog/excel-to-business-system-signs.html): 予約・顧客・案件の管理をExcelや紙で続けて、ミスや二重入力が増えていませんか。業務管理システムに移すべきサインと、作る前に決めること、費用の考え方を整理しました。
 - [ホームページが見られない・表示されないときの原因と確認順](https://kairos-web.jp/blog/website-not-showing-causes-checklist.html): 自社のホームページが急に開かない、エラーが出るときに、慌てず順番に確認するための手順です。主な原因の見分け方、連絡先、日頃の備え、お客様へのお知らせの出し方を解説します。
 - [LP・コーポレートサイト・ECサイトの違いは？ホームページの種類と選び方](https://kairos-web.jp/blog/lp-corporate-ec-difference.html): ホームページ制作で迷いやすい、LP（ランディングページ）・コーポレートサイト・ECサイトの違いを、目的別に整理しました。どれを作ればよいか、判断の目安と費用感の考え方も紹介します。
 - [WordPressの更新方法｜失敗しないための手順と、更新前に確認したいこと](https://kairos-web.jp/blog/wordpress-update-how-to.html): WordPressの更新は、バックアップ、プラグインとテーマの確認、更新、表示の確認の順で進めます。公式の説明をもとに、初心者向けに手順と、止まったときの対処を整理しました。
