@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WordPressは影響を受ける？PHPバージョンの確認方法と対応｜Kairos ブログ</title>
-<meta name="description" content="WordPressで作ったホームページは、PHPの脆弱性（PHP2shell）の影響を受けるのか。PHPバージョンの確認方法と、WordPress本体の脆弱性（wp2shell）の確認点を、IPAの情報で整理します。">
+<title>WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する｜Kairos ブログ</title>
+<meta name="description" content="WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。">
 <link rel="canonical" href="https://kairos-web.jp/blog/wordpress-php-version-check.html">
 <link rel="alternate" type="application/rss+xml" title="Kairos ブログ" href="/feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="Kairos">
-<meta property="og:title" content="WordPressは影響を受ける？PHPバージョンの確認方法と対応｜Kairos ブログ">
-<meta property="og:description" content="WordPressで作ったホームページは、PHPの脆弱性（PHP2shell）の影響を受けるのか。PHPバージョンの確認方法と、WordPress本体の脆弱性（wp2shell）の確認点を、IPAの情報で整理します。">
+<meta property="og:title" content="WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する｜Kairos ブログ">
+<meta property="og:description" content="WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。">
 <meta property="og:url" content="https://kairos-web.jp/blog/wordpress-php-version-check.html">
 <meta property="og:image" content="https://kairos-web.jp/assets/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="WordPressは影響を受ける？PHPバージョンの確認方法と対応｜Kairos ブログ">
-<meta name="twitter:description" content="WordPressで作ったホームページは、PHPの脆弱性（PHP2shell）の影響を受けるのか。PHPバージョンの確認方法と、WordPress本体の脆弱性（wp2shell）の確認点を、IPAの情報で整理します。">
+<meta name="twitter:title" content="WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する｜Kairos ブログ">
+<meta name="twitter:description" content="WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。">
 <meta name="twitter:image" content="https://kairos-web.jp/assets/ogp.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -27,13 +27,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://kairos-web.jp/blog/wordpress-php-version-check.html#post","mainEntityOfPage":"https://kairos-web.jp/blog/wordpress-php-version-check.html","url":"https://kairos-web.jp/blog/wordpress-php-version-check.html","headline":"WordPressは影響を受ける？PHPバージョンの確認方法と対応","description":"WordPressで作ったホームページは、PHPの脆弱性（PHP2shell）の影響を受けるのか。PHPバージョンの確認方法と、WordPress本体の脆弱性（wp2shell）の確認点を、IPAの情報で整理します。","inLanguage":"ja","image":"https://kairos-web.jp/assets/ogp.png","datePublished":"2026-10-31","dateModified":"2026-10-31","articleSection":"セキュリティ","author":{"@id":"https://kairos-web.jp/#business"},"publisher":{"@id":"https://kairos-web.jp/#business"},"isPartOf":{"@id":"https://kairos-web.jp/#website"},"keywords":"WordPress, PHPバージョン, 確認方法, wp2shell, 脆弱性"}
+{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://kairos-web.jp/blog/wordpress-php-version-check.html#post","mainEntityOfPage":"https://kairos-web.jp/blog/wordpress-php-version-check.html","url":"https://kairos-web.jp/blog/wordpress-php-version-check.html","headline":"WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する","description":"WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。","inLanguage":"ja","image":"https://kairos-web.jp/assets/ogp.png","datePublished":"2026-10-31","dateModified":"2026-11-24","articleSection":"セキュリティ","author":{"@id":"https://kairos-web.jp/#business"},"publisher":{"@id":"https://kairos-web.jp/#business"},"isPartOf":{"@id":"https://kairos-web.jp/#website"},"keywords":"WordPress, PHPバージョン, PHPバージョン確認, WordPress PHP 対応, wp2shell, 脆弱性"}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kairos-web.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://kairos-web.jp/blog/"},{"@type":"ListItem","position":3,"name":"WordPressは影響を受ける？PHPバージョンの確認方法と対応","item":"https://kairos-web.jp/blog/wordpress-php-version-check.html"}]}
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kairos-web.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://kairos-web.jp/blog/"},{"@type":"ListItem","position":3,"name":"WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する","item":"https://kairos-web.jp/blog/wordpress-php-version-check.html"}]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"WordPress を更新すれば、PHP も更新されますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。WordPress 本体の更新と、PHP の更新は、別です。PHP は、ホスティング環境（サーバー）側で更新するもので、サーバー会社の管理画面や、サーバー会社への依頼で行います。"}},{"@type":"Question","name":"WordPress のバージョンは、どこで確認できますか？","acceptedAnswer":{"@type":"Answer","text":"管理画面の「ダッシュボード」→「更新」で、現在のバージョンと、更新の有無を確認できます。"}},{"@type":"Question","name":"WordPress は、もう使わないほうがいいのですか？","acceptedAnswer":{"@type":"Answer","text":"そうとは限りません。大切なのは、PHP と WordPress 本体、テーマ、プラグインを、最新に保つことです。更新を続けられる体制があるかが、判断のポイントになります。"}}]}
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"WordPress を更新すれば、PHP も更新されますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。WordPress 本体の更新と、PHP の更新は、別です。PHP は、ホスティング環境（サーバー）側で更新するもので、サーバー会社の管理画面や、サーバー会社への依頼で行います。"}},{"@type":"Question","name":"WordPress のバージョンは、どこで確認できますか？","acceptedAnswer":{"@type":"Answer","text":"管理画面の「ダッシュボード」→「更新」で、現在のバージョンと、更新の有無を確認できます。"}},{"@type":"Question","name":"PHP 8.1 を使っています。WordPress を使い続けて大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"PHP 8.1 以前は、PHP のプロジェクトによるサポートが終了しており、更新が提供されません。サーバー会社が独自に対策している場合もあるため、まずサーバー会社に確認してください。PHP を新しい版に上げるときは、先にバックアップを取り、テーマやプラグインが新しい版に対応しているかを確かめてから進めると安全です。"}},{"@type":"Question","name":"WordPress は、もう使わないほうがいいのですか？","acceptedAnswer":{"@type":"Answer","text":"そうとは限りません。大切なのは、PHP と WordPress 本体、テーマ、プラグインを、最新に保つことです。更新を続けられる体制があるかが、判断のポイントになります。"}}]}
 </script>
 <style>
 :root{--black:#0f0f0f;--gray-dark:#444;--gray:#888;--border:#e8e8e8;--bg:#fafafa;--white:#fff;--accent:#c4714a;--accent-light:#f0e8e3}
@@ -196,27 +196,33 @@ gtag('js',new Date());gtag('config','G-0D5FE87BBJ');
 <div class="page-hero">
   <p class="breadcrumb"><a href="/index.html">Home</a> / <a href="/blog/">ブログ</a> / セキュリティ</p>
   <p class="eyebrow">セキュリティ</p>
-  <h1 class="page-title">WordPressは影響を受ける？PHPバージョンの確認方法と対応</h1>
-  <p class="meta">公開：2026年10月31日</p>
+  <h1 class="page-title">WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する</h1>
+  <p class="meta">公開：2026年10月31日／更新：2026年11月24日</p>
 </div>
 
 <section class="blk">
   <div class="wrap prose">
 <p>「うちのホームページは WordPress で作っているけれど、今回の PHP の脆弱性は関係あるの？」という質問を、よく目にします。結論から言うと、<strong>WordPress は PHP で動いているため、PHP のバージョンが古ければ、影響を受けうる</strong>、ということです。この記事では、確認の方法と、あわせて確認したい WordPress 本体の脆弱性について、IPA の情報をもとに整理します。</p>
 
+<h2>WordPress の PHP バージョンを確認する方法（管理画面で数分）</h2>
+<p>WordPress の管理画面にログインできれば、数分で確認できます。</p>
+<ol>
+<li>管理画面の左メニューから、「ツール」→「サイトヘルス」を開きます。</li>
+<li>上の「情報」タブを開きます。</li>
+<li>「サーバー」の項目を開き、「PHP バージョン」の欄を見ます。</li>
+</ol>
+<p>管理画面に入れない場合や、表示が見つからない場合は、次の方法もあります。</p>
+<ul>
+<li><strong>サーバー会社の管理画面で見る：</strong>多くのサーバー会社では、管理画面に、PHP のバージョン（または設定）の項目があります。</li>
+<li><strong>制作会社やサーバー会社に聞く：</strong>いちばん確実な方法です。「PHP のバージョンを教えてください」と聞くだけで、答えてもらえます。</li>
+</ul>
+<p>バージョンが分かったら、<a href="/tools/php-check.html">PHPバージョン診断</a>（無料）に入力すると、更新が必要かを判定できます。下の早見表と見比べても確認できます。</p>
+
 <h2>WordPress と PHP の関係</h2>
 <p>WordPress は、PHP というプログラムの上で動くシステムです。そのため、2026年10月に公表された PHP の脆弱性（PHP2shell）の対象となる版を使っていれば、WordPress のサイトも、影響を受けうることになります。詳しくは、<a href="/blog/php2shell-explained.html">PHP2shell とは？何が問題で、何をすればいい？</a>をご覧ください。</p>
 <p>注意したいのは、<strong>WordPress 本体の更新では、PHP のバージョンは変わらない</strong>ことです。PHP は、ホスティング環境（サーバー）側で更新します。</p>
 
-<h2>PHP のバージョンを確認する方法</h2>
-<ul>
-<li><strong>WordPress の管理画面で見る：</strong>「ツール」→「サイトヘルス」→「情報」→「サーバー」の、PHP のバージョンの項目を見ます。</li>
-<li><strong>サーバー会社の管理画面で見る：</strong>多くのサーバー会社では、管理画面に、PHP のバージョン（または設定）の項目があります。</li>
-<li><strong>制作会社やサーバー会社に聞く：</strong>いちばん確実な方法です。「PHP のバージョンを教えてください」と聞くだけで、答えてもらえます。</li>
-</ul>
-<p>バージョンが分かったら、<a href="/tools/php-check.html">PHPバージョン診断</a>（無料）に入力すると、更新が必要かを判定できます。</p>
-
-<h2>どのバージョンなら安全か</h2>
+<h2>PHP のバージョン早見表｜どの版なら安全か</h2>
 <p>IPA によると、PHP の次のバージョンより前の版が対象で、修正版は、各系統の最新版です。</p>
 <table class="ptable">
 <thead><tr><th>PHP の系統</th><th>修正版（この版以降）</th></tr></thead>
@@ -264,7 +270,7 @@ gtag('js',new Date());gtag('config','G-0D5FE87BBJ');
   <div class="wrap faq">
     <p class="eyebrow">FAQ</p>
     <h2 class="h2">よくあるご質問</h2>
-    <details><summary>WordPress を更新すれば、PHP も更新されますか？</summary><p>いいえ。WordPress 本体の更新と、PHP の更新は、別です。PHP は、ホスティング環境（サーバー）側で更新するもので、サーバー会社の管理画面や、サーバー会社への依頼で行います。</p></details><details><summary>WordPress のバージョンは、どこで確認できますか？</summary><p>管理画面の「ダッシュボード」→「更新」で、現在のバージョンと、更新の有無を確認できます。</p></details><details><summary>WordPress は、もう使わないほうがいいのですか？</summary><p>そうとは限りません。大切なのは、PHP と WordPress 本体、テーマ、プラグインを、最新に保つことです。更新を続けられる体制があるかが、判断のポイントになります。</p></details>
+    <details><summary>WordPress を更新すれば、PHP も更新されますか？</summary><p>いいえ。WordPress 本体の更新と、PHP の更新は、別です。PHP は、ホスティング環境（サーバー）側で更新するもので、サーバー会社の管理画面や、サーバー会社への依頼で行います。</p></details><details><summary>WordPress のバージョンは、どこで確認できますか？</summary><p>管理画面の「ダッシュボード」→「更新」で、現在のバージョンと、更新の有無を確認できます。</p></details><details><summary>PHP 8.1 を使っています。WordPress を使い続けて大丈夫ですか？</summary><p>PHP 8.1 以前は、PHP のプロジェクトによるサポートが終了しており、更新が提供されません。サーバー会社が独自に対策している場合もあるため、まずサーバー会社に確認してください。PHP を新しい版に上げるときは、先にバックアップを取り、テーマやプラグインが新しい版に対応しているかを確かめてから進めると安全です。</p></details><details><summary>WordPress は、もう使わないほうがいいのですか？</summary><p>そうとは限りません。大切なのは、PHP と WordPress 本体、テーマ、プラグインを、最新に保つことです。更新を続けられる体制があるかが、判断のポイントになります。</p></details>
   </div>
 </section>
 <section class="blk" style="background:var(--bg)">
