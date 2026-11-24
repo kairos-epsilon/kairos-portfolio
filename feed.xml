@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 23 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 25 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>PHPの脆弱性（2026年11月）｜10月に更新した方も版の再確認を</title>
+    <link>https://kairos-web.jp/blog/php-security-release-november-2026.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/php-security-release-november-2026.html</guid>
+    <pubDate>Wed, 25 Nov 2026 09:00:00 +0900</pubDate>
+    <category>ニュース解説</category>
+    <description>2026年11月に公開されたPHPのセキュリティ修正を、IPAとphp.netの情報をもとに解説。修正版の番号、10月に更新した場合の考え方、すぐに更新できないときの相談の仕方を整理しました。</description>
+  </item>
   <item>
     <title>Excelや紙の管理が限界かも？業務管理システムに移す判断の目安</title>
     <link>https://kairos-web.jp/blog/excel-to-business-system-signs.html</link>
