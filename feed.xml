@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 25 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>予約システムは既製サービスか、オリジナル開発か？小さな会社の選び方</title>
+    <link>https://kairos-web.jp/blog/reservation-system-choose-saas-or-custom.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/reservation-system-choose-saas-or-custom.html</guid>
+    <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
+    <category>システム開発</category>
+    <description>予約システムを入れたいとき、月額の既製サービスを使うか、自社に合わせて作るかで迷う方へ。それぞれの向き不向き、比べるときの観点、作る場合の進め方と費用の考え方を、ITに詳しくない方向けに整理しました。</description>
+  </item>
   <item>
     <title>PHPの脆弱性（2026年11月）｜10月に更新した方も版の再確認を</title>
     <link>https://kairos-web.jp/blog/php-security-release-november-2026.html</link>

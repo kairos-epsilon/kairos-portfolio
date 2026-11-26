@@ -40,6 +40,7 @@
 
 ## ブログ
 - [Kairos ブログ](https://kairos-web.jp/blog/): ホームページ制作・システム開発・SEO・セキュリティ・業務効率化の話題。出典を確かめて公開しています
+- [予約システムは既製サービスか、オリジナル開発か？小さな会社の選び方](https://kairos-web.jp/blog/reservation-system-choose-saas-or-custom.html): 予約システムを入れたいとき、月額の既製サービスを使うか、自社に合わせて作るかで迷う方へ。それぞれの向き不向き、比べるときの観点、作る場合の進め方と費用の考え方を、ITに詳しくない方向けに整理しました。
 - [PHPの脆弱性（2026年11月）｜10月に更新した方も版の再確認を](https://kairos-web.jp/blog/php-security-release-november-2026.html): 2026年11月に公開されたPHPのセキュリティ修正を、IPAとphp.netの情報をもとに解説。修正版の番号、10月に更新した場合の考え方、すぐに更新できないときの相談の仕方を整理しました。
 - [Excelや紙の管理が限界かも？業務管理システムに移す判断の目安](https://kairos-web.jp/blog/excel-to-business-system-signs.html): 予約・顧客・案件の管理をExcelや紙で続けて、ミスや二重入力が増えていませんか。業務管理システムに移すべきサインと、作る前に決めること、費用の考え方を整理しました。
 - [ホームページが見られない・表示されないときの原因と確認順](https://kairos-web.jp/blog/website-not-showing-causes-checklist.html): 自社のホームページが急に開かない、エラーが出るときに、慌てず順番に確認するための手順です。主な原因の見分け方、連絡先、日頃の備え、お客様へのお知らせの出し方を解説します。
@@ -54,7 +55,6 @@
 - [WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する](https://kairos-web.jp/blog/wordpress-php-version-check.html): WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。
 - [ホームページが改ざん・乗っ取りされたら？初動対応と日頃の備え](https://kairos-web.jp/blog/website-hacked-what-to-do.html): ホームページが改ざんされたとき、まず何をすればよいか。警察庁の案内にもとづき、初動対応の手順と、日頃の備え、相談先を、非専門家の方にも分かるように整理しました。
 - [PHP2shell（PHPの脆弱性）とは？何が問題で、何をすればいい？](https://kairos-web.jp/blog/php2shell-explained.html): 2026年10月に公表されたPHPの脆弱性「PHP2shell」を、IPAとphp.netの情報をもとにやさしく解説。何が問題か、誰が対象か、修正版、いまやることを整理しました。
-- [「保護されていない通信」「送信しようとしている情報は保護されません」と出たら](https://kairos-web.jp/blog/not-secure-warning-https.html): 自社のホームページに「保護されていない通信」や「送信しようとしている情報は保護されません」と表示される。意味と原因、運営者が確認する手順を、https化や証明書の期限を含めてやさしく解説します。
 
 ## 問い合わせ
 - 公式LINE: https://lin.ee/SvN5SIm
