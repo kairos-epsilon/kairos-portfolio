@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>PHP 8.2のサポート終了は2026年12月31日｜移行の進め方と確認すること</title>
+    <link>https://kairos-web.jp/blog/php-82-end-of-support-migration.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/php-82-end-of-support-migration.html</guid>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+    <category>セキュリティ</category>
+    <description>PHP 8.2のセキュリティサポートは2026年12月31日で終わります。php.netとWordPress公式の情報をもとに、移行先の版の選び方、PHPのバージョンアップ前の確認、サーバー会社への相談の仕方を整理しました。</description>
+  </item>
   <item>
     <title>予約システムは既製サービスか、オリジナル開発か？小さな会社の選び方</title>
     <link>https://kairos-web.jp/blog/reservation-system-choose-saas-or-custom.html</link>
