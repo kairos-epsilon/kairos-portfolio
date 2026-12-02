@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>ホームページから問い合わせが来ない？増やすために見直したい導線とフォーム</title>
+    <link>https://kairos-web.jp/blog/increase-website-inquiries.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/increase-website-inquiries.html</guid>
+    <pubDate>Wed, 02 Dec 2026 09:00:00 +0900</pubDate>
+    <category>SEO・集客</category>
+    <description>ホームページはあるのに問い合わせが来ない。そんなときに、作り直す前に見直したい「連絡先の見つけやすさ」「フォームの項目」「送信後の流れ」を、ITに詳しくない方向けに順番に整理しました。</description>
+  </item>
   <item>
     <title>PHP 8.2のサポート終了は2026年12月31日｜移行の進め方と確認すること</title>
     <link>https://kairos-web.jp/blog/php-82-end-of-support-migration.html</link>
