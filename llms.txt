@@ -40,6 +40,7 @@
 
 ## ブログ
 - [Kairos ブログ](https://kairos-web.jp/blog/): ホームページ制作・システム開発・SEO・セキュリティ・業務効率化の話題。出典を確かめて公開しています
+- [IT-BCPとは？中小企業がシステム障害に備える3つの決めごと](https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html): システムやホームページが止まったとき、仕事をどう続けるかを決めておくのがIT-BCPの考え方です。IPAのガイドラインをもとに、目標復旧時間・バックアップ・止まったときの動き方を、中小企業向けにやさしく整理します。
 - [ホームページから問い合わせが来ない？増やすために見直したい導線とフォーム](https://kairos-web.jp/blog/increase-website-inquiries.html): ホームページはあるのに問い合わせが来ない。そんなときに、作り直す前に見直したい「連絡先の見つけやすさ」「フォームの項目」「送信後の流れ」を、ITに詳しくない方向けに順番に整理しました。
 - [PHP 8.2のサポート終了は2026年12月31日｜移行の進め方と確認すること](https://kairos-web.jp/blog/php-82-end-of-support-migration.html): PHP 8.2のセキュリティサポートは2026年12月31日で終わります。php.netとWordPress公式の情報をもとに、移行先の版の選び方、PHPのバージョンアップ前の確認、サーバー会社への相談の仕方を整理しました。
 - [予約システムは既製サービスか、オリジナル開発か？小さな会社の選び方](https://kairos-web.jp/blog/reservation-system-choose-saas-or-custom.html): 予約システムを入れたいとき、月額の既製サービスを使うか、自社に合わせて作るかで迷う方へ。それぞれの向き不向き、比べるときの観点、作る場合の進め方と費用の考え方を、ITに詳しくない方向けに整理しました。
@@ -54,7 +55,6 @@
 - [ホームページの管理画面パスワードを守る｜使い回し対策と二段階認証](https://kairos-web.jp/blog/admin-password-two-factor-website.html): ホームページの管理画面やサーバーのパスワードは、乗っ取りの入口になりやすい場所です。使い回しをやめる、長くする、二段階認証を使うなど、今日からできる守り方を初心者向けに整理しました。
 - [ホームページのバックアップとは？何を・どこに・どれくらい取るか](https://kairos-web.jp/blog/website-backup-basics.html): ホームページのバックアップは、改ざんや更新の失敗に備える基本の対策です。何を、どこに、どれくらいの頻度で取ればよいか、戻せるかの確認方法まで、初心者向けに整理しました。
 - [Googleビジネスプロフィールとは？地域のお店が最初に整えたい5つのこと](https://kairos-web.jp/blog/google-business-profile-basics.html): Googleマップや検索で「近くのお店」として見つけてもらうための Googleビジネスプロフィール。最初に整えたい5つのポイントと、出張型の方の「サービス提供地域」の設定を、やさしく解説します。
-- [WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する](https://kairos-web.jp/blog/wordpress-php-version-check.html): WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。
 
 ## 問い合わせ
 - 公式LINE: https://lin.ee/SvN5SIm

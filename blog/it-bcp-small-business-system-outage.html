@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IT-BCPとは？中小企業がシステム障害に備える3つの決めごと｜Kairos ブログ</title>
+<meta name="description" content="システムやホームページが止まったとき、仕事をどう続けるかを決めておくのがIT-BCPの考え方です。IPAのガイドラインをもとに、目標復旧時間・バックアップ・止まったときの動き方を、中小企業向けにやさしく整理します。">
+<link rel="canonical" href="https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html">
+<link rel="alternate" type="application/rss+xml" title="Kairos ブログ" href="/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Kairos">
+<meta property="og:title" content="IT-BCPとは？中小企業がシステム障害に備える3つの決めごと｜Kairos ブログ">
+<meta property="og:description" content="システムやホームページが止まったとき、仕事をどう続けるかを決めておくのがIT-BCPの考え方です。IPAのガイドラインをもとに、目標復旧時間・バックアップ・止まったときの動き方を、中小企業向けにやさしく整理します。">
+<meta property="og:url" content="https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html">
+<meta property="og:image" content="https://kairos-web.jp/assets/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IT-BCPとは？中小企業がシステム障害に備える3つの決めごと｜Kairos ブログ">
+<meta name="twitter:description" content="システムやホームページが止まったとき、仕事をどう続けるかを決めておくのがIT-BCPの考え方です。IPAのガイドラインをもとに、目標復旧時間・バックアップ・止まったときの動き方を、中小企業向けにやさしく整理します。">
+<meta name="twitter:image" content="https://kairos-web.jp/assets/ogp.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html#post","mainEntityOfPage":"https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html","url":"https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html","headline":"IT-BCPとは？中小企業がシステム障害に備える3つの決めごと","description":"システムやホームページが止まったとき、仕事をどう続けるかを決めておくのがIT-BCPの考え方です。IPAのガイドラインをもとに、目標復旧時間・バックアップ・止まったときの動き方を、中小企業向けにやさしく整理します。","inLanguage":"ja","image":"https://kairos-web.jp/assets/ogp.png","datePublished":"2026-12-04","dateModified":"2026-12-04","articleSection":"セキュリティ","author":{"@id":"https://kairos-web.jp/#business"},"publisher":{"@id":"https://kairos-web.jp/#business"},"isPartOf":{"@id":"https://kairos-web.jp/#website"},"keywords":"IT-BCP, 事業継続, システム障害, バックアップ, 中小企業"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kairos-web.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://kairos-web.jp/blog/"},{"@type":"ListItem","position":3,"name":"IT-BCPとは？中小企業がシステム障害に備える3つの決めごと","item":"https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"IT-BCPは、小さな会社や個人事業でも必要ですか？","acceptedAnswer":{"@type":"Answer","text":"立派な計画書を作る必要はありません。止まると困る仕事とシステム、何時間までなら止まってもよいか、止まったときの連絡と代わりのやり方、の3つを紙1枚にまとめておくだけでも、いざというときの慌て方が変わります。IPAのガイドラインも、法人だけでなく個人事業主を含む中小企業を対象にしています。"}},{"@type":"Question","name":"目標復旧時間（RTO）と目標復旧時点（RPO）の違いは何ですか？","acceptedAnswer":{"@type":"Answer","text":"IPAのガイドラインでは、目標復旧時間（RTO）は目標の状態まで戻すのにかかる時間、目標復旧時点（RPO）は目標とする復旧の時点（直近のバックアップの時点）と説明されています。「何時間で戻すか」と「どの時点のデータまで戻せればよいか」の違いです。"}},{"@type":"Question","name":"バックアップを取っていれば、システム障害の備えは十分ですか？","acceptedAnswer":{"@type":"Answer","text":"バックアップは大切な土台ですが、それだけでは足りないことがあります。実際に戻せるかの確認、戻すまでの間の代わりのやり方、お客様や取引先への連絡方法も、あわせて決めておくと安心です。"}}]}
+</script>
+<style>
+:root{--black:#0f0f0f;--gray-dark:#444;--gray:#888;--border:#e8e8e8;--bg:#fafafa;--white:#fff;--accent:#c4714a;--accent-light:#f0e8e3}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Noto Sans JP',sans-serif;font-weight:300;background:var(--white);color:var(--black);overflow-x:hidden}
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);height:60px;display:flex;align-items:center;padding:0 48px;justify-content:space-between}
+.header-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:600;letter-spacing:.06em;color:var(--black);text-decoration:none}
+.header-logo span{color:var(--accent)}
+nav{display:flex;gap:32px;align-items:center}
+nav a{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);text-decoration:none;transition:color .2s}
+nav a:hover,nav a.active{color:var(--black)}
+.nav-contact{border:1px solid var(--black);padding:7px 18px;font-size:10px;letter-spacing:.14em;color:var(--black)!important}
+.nav-contact:hover{background:var(--black);color:var(--white)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none}
+.hamburger span{width:20px;height:1px;background:var(--black);display:block}
+.mobile-menu{position:fixed;inset:0;background:var(--white);z-index:150;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;transform:translateX(100%);transition:transform .35s ease}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{font-family:'Playfair Display',serif;font-size:28px;color:var(--black);text-decoration:none}
+.mobile-close{position:absolute;top:18px;right:24px;background:none;border:none;font-size:24px;cursor:pointer;color:var(--gray)}
+
+.page-hero{padding:120px 48px 64px;border-bottom:1px solid var(--border);background:var(--bg)}
+.breadcrumb{font-size:11px;letter-spacing:.12em;color:var(--gray);margin-bottom:20px}
+.breadcrumb a{color:var(--gray);text-decoration:none}.breadcrumb a:hover{color:var(--black)}
+.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:'';width:24px;height:1px;background:var(--accent)}
+.page-title{font-family:'Playfair Display','Noto Sans JP',serif;font-size:clamp(26px,4vw,44px);font-weight:400;line-height:1.45;margin-bottom:20px}
+.page-desc{font-size:13px;line-height:2.2;color:var(--gray-dark);max-width:640px}
+.work-badge{display:inline-block;font-size:10px;font-weight:500;letter-spacing:.1em;padding:3px 12px;border-radius:99px;margin-bottom:16px;border:1px solid;line-height:1.6}
+.work-badge.is-deliv{background:var(--accent);color:#fff;border-color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 48px}
+section.blk{padding:80px 0;border-bottom:1px solid var(--border)}
+.h2{font-family:'Playfair Display','Noto Sans JP',serif;font-size:clamp(22px,3vw,30px);font-weight:400;line-height:1.5;margin-bottom:12px}
+.h2 em{font-style:italic;color:var(--accent)}
+.lead{font-size:13px;line-height:2.2;color:var(--gray-dark);max-width:700px}
+.shot{border:1px solid var(--border);background:var(--bg);overflow:hidden}
+.shot img{width:100%;height:auto;display:block}
+.spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border);margin-top:2px}
+.spec-item{background:var(--bg);padding:18px 22px}
+.spec-label{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.spec-value{font-size:12px;color:var(--gray-dark);line-height:1.8}
+.ps{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--border);margin-top:28px}
+.ps>div{background:var(--white);padding:36px}
+.ps h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;font-weight:500}
+.ps p{font-size:12px;line-height:2.1;color:var(--gray-dark)}
+.craft{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--border);margin-top:28px}
+.craft>div{background:var(--white);padding:32px 34px}
+.craft h4{font-size:14px;font-weight:500;line-height:1.7;margin-bottom:10px}
+.craft h4 span{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;font-weight:400}
+.craft p{font-size:12px;line-height:2.1;color:var(--gray-dark)}
+.tech-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px}
+.tech-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--border);padding:4px 11px;color:var(--gray)}
+.btn{display:inline-block;background:var(--black);color:#fff;padding:14px 36px;font-size:11px;letter-spacing:.16em;text-decoration:none;transition:background .25s}
+.btn:hover{background:var(--accent)}
+.btn.ghost{background:transparent;color:var(--black);border:1px solid var(--black)}
+.btn.ghost:hover{background:var(--black);color:#fff}
+.site-link{margin-top:28px}
+.credit{font-size:11px;line-height:2;color:var(--gray);margin-top:20px}
+.cta{padding:72px 0;text-align:center}
+.cta p{font-size:13px;line-height:2.1;color:var(--gray-dark);margin-bottom:24px}
+.cta .sub{font-size:11px;color:var(--gray);margin:20px 0 0}
+.cta .sub a{color:var(--gray-dark)}
+footer{background:var(--black);color:#fff;padding:48px;border-top:1px solid rgba(255,255,255,.08)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center}
+.footer-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:600;letter-spacing:.06em}.footer-logo span{color:var(--accent)}
+.footer-copy{font-size:11px;color:rgba(255,255,255,.25)}
+.footer-nav{display:flex;gap:24px}.footer-nav a{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);text-decoration:none}.footer-nav a:hover{color:#fff}
+@media(max-width:960px){
+ header{padding:0 24px}nav{display:none}.hamburger{display:flex}
+ .page-hero{padding:100px 24px 48px}.wrap{padding:0 24px}section.blk{padding:56px 0}
+ .spec-grid{grid-template-columns:1fr}.ps{grid-template-columns:1fr}.ps>div{padding:28px 24px}
+ .craft{grid-template-columns:1fr}.craft>div{padding:26px 24px}
+ .footer-bottom{flex-direction:column;gap:20px;text-align:center}.footer-nav{flex-wrap:wrap;justify-content:center}footer{padding:40px 24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.prose p{font-size:13px;line-height:2.2;color:var(--gray-dark);max-width:760px;margin-top:16px}.prose h2{font-family:'Playfair Display','Noto Sans JP',serif;font-size:clamp(20px,2.6vw,26px);font-weight:400;line-height:1.6;margin-top:48px;max-width:760px}.prose h3{font-size:15px;font-weight:500;line-height:1.8;margin-top:32px;max-width:760px}.prose ul,.prose ol{margin:16px 0 0 1.2em;max-width:760px}.prose li{font-size:13px;line-height:2.2;color:var(--gray-dark)}.prose a,.src a,.lead a,.note a{color:var(--accent)}.prose blockquote{border-left:2px solid var(--accent);padding:4px 0 4px 18px;margin:20px 0 0;max-width:760px}.prose table{width:100%;max-width:760px;border-collapse:collapse;margin-top:24px;font-size:12px}.prose th,.prose td{border-bottom:1px solid var(--border);padding:12px 10px;text-align:left;line-height:1.9;color:var(--gray-dark)}.prose th{font-weight:500;color:var(--black)}.meta{font-size:11px;color:var(--gray);margin-top:20px;letter-spacing:.06em}.src li{font-size:12px;line-height:2.1;color:var(--gray-dark);margin-left:1.2em}.faq details{border-bottom:1px solid var(--border);padding:18px 0}.faq summary{cursor:pointer;font-size:14px;font-weight:500;line-height:1.8}.faq details p{font-size:12px;line-height:2.1;color:var(--gray-dark);margin-top:10px}.note{font-size:11px;color:var(--gray);line-height:2;margin-top:16px}.plist{list-style:none;margin:28px 0 0;padding:0;max-width:860px}.plist li{border-bottom:1px solid var(--border);padding:22px 0}.plist a.t{font-size:16px;font-weight:500;line-height:1.7;color:var(--black);text-decoration:none}.plist a.t:hover{color:var(--accent)}.plist .m{font-size:10px;letter-spacing:.12em;color:var(--gray);margin-bottom:6px}.plist .m b{color:var(--accent);font-weight:500;margin-left:10px}.plist p{font-size:12px;line-height:2;color:var(--gray-dark);margin-top:6px}.pin{background:var(--bg);padding:22px 24px;margin-top:28px;max-width:860px}.pin .m{font-size:10px;letter-spacing:.2em;color:var(--accent);margin-bottom:6px}</style>
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0D5FE87BBJ"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-0D5FE87BBJ');
+</script>
+<!-- Microsoft Clarity -->
+<script>
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z6cmrb2gry");
+</script>
+</head>
+<body>
+<header>
+  <a href="/index.html" class="header-logo">Kairos <span>Web Production</span></a>
+  <nav class="gnav" aria-label="メインメニュー">
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">制作実績<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/lp.html">サイト（LP）制作</a><a href="/corporate.html">コーポレートサイト</a><a href="/ec.html">EC（ネットショップ）</a><a href="/system.html">システム開発</a></div></div></div>
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">料金・サービス<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/index.html#pricing">料金</a><a href="/index.html#maintenance">保守・運用</a><a href="/index.html#logistics">運送・物流業の方へ</a><a href="/index.html#faq">FAQ</a></div></div></div>
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">ブログ・診断<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/blog/">ブログ</a><a href="/tools/">セキュリティ診断</a></div></div></div>
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">Kairosについて<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/index.html#message">代表挨拶</a><a href="/index.html#company">運営者情報</a></div></div></div>
+  <a href="https://lin.ee/SvN5SIm" target="_blank" rel="noopener" class="nav-contact">Contact</a>
+</nav>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()" aria-label="メニューを閉じる">✕</button>
+  <div class="mm-wrap">
+    <a class="mm-home" href="/index.html" onclick="toggleMenu()">ホーム</a>
+    <details class="mm-group"><summary>制作実績</summary><div class="mm-links"><a href="/lp.html" onclick="toggleMenu()">サイト（LP）制作</a><a href="/corporate.html" onclick="toggleMenu()">コーポレートサイト</a><a href="/ec.html" onclick="toggleMenu()">EC（ネットショップ）</a><a href="/system.html" onclick="toggleMenu()">システム開発</a></div></details>
+    <details class="mm-group"><summary>料金・サービス</summary><div class="mm-links"><a href="/index.html#pricing" onclick="toggleMenu()">料金</a><a href="/index.html#maintenance" onclick="toggleMenu()">保守・運用</a><a href="/index.html#logistics" onclick="toggleMenu()">運送・物流業の方へ</a><a href="/index.html#faq" onclick="toggleMenu()">FAQ</a></div></details>
+    <details class="mm-group"><summary>ブログ・診断</summary><div class="mm-links"><a href="/blog/" onclick="toggleMenu()">ブログ</a><a href="/tools/" onclick="toggleMenu()">セキュリティ診断</a></div></details>
+    <details class="mm-group"><summary>Kairosについて</summary><div class="mm-links"><a href="/index.html#message" onclick="toggleMenu()">代表挨拶</a><a href="/index.html#company" onclick="toggleMenu()">運営者情報</a></div></details>
+    <a onclick="toggleMenu()" href="https://lin.ee/SvN5SIm" target="_blank" rel="noopener" class="mm-contact">Contact</a>
+  </div>
+</div>
+<style id="gnav-css">
+.gnav{display:flex;align-items:center;gap:30px}
+@media (max-width:960px){.gnav{display:none}}
+.gn-group{position:relative}
+.gn-btn{font-family:'Noto Sans JP',sans-serif;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:none;color:var(--text-muted,var(--gray,#888));background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:12px 2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.gn-btn svg{width:10px;height:10px;transition:transform .25s}
+.gn-group:has(a.active)>.gn-btn{color:var(--text-primary,var(--black,#0f0f0f));border-bottom-color:var(--accent,#c4714a)}
+.gn-btn:hover,.gn-group.open>.gn-btn{color:var(--text-primary,var(--black,#0f0f0f))}
+.gn-group.open>.gn-btn svg{transform:rotate(180deg)}
+.gn-panel{position:absolute;top:100%;left:50%;min-width:210px;padding-top:10px;transform:translate(-50%,6px);opacity:0;visibility:hidden;transition:opacity .2s,transform .25s,visibility .2s;z-index:210}
+.gn-panel-in{background:#fff;border:1px solid var(--border,#e5e5e5);border-radius:10px;box-shadow:0 14px 44px rgba(0,0,0,.13);padding:8px}
+.gn-group.open>.gn-panel{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (hover:hover){.gn-group:hover>.gn-panel{opacity:1;visibility:visible;transform:translate(-50%,0)}.gn-group:hover>.gn-btn{color:var(--text-primary,var(--black,#0f0f0f))}.gn-group:hover>.gn-btn svg{transform:rotate(180deg)}}
+.gn-panel a{display:block;padding:11px 16px;border-radius:6px;font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:none;white-space:nowrap;color:var(--text-primary,var(--black,#0f0f0f))!important;transition:background .2s,color .2s}
+.gn-panel a::after{display:none!important}
+.gn-panel a:hover{background:rgba(196,113,74,.09);color:var(--accent,#c4714a)!important}
+.gn-panel a.active{color:var(--accent,#c4714a)!important;font-weight:500}
+.mobile-menu{display:flex;flex-direction:column;align-items:center;justify-content:safe center;overflow-y:auto;padding:72px 0 40px;gap:0}
+.mm-wrap{width:min(88vw,380px)}
+.mm-home,.mm-group>summary{display:flex;justify-content:space-between;align-items:center;padding:19px 4px;font-family:'Playfair Display','Noto Sans JP',serif;font-size:20px;font-weight:400;color:var(--text-primary,var(--black,#0f0f0f));border-bottom:1px solid var(--border,#e5e5e5);cursor:pointer;list-style:none}
+.mm-group>summary::-webkit-details-marker{display:none}
+.mm-group>summary::after{content:'';width:8px;height:8px;margin-right:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .3s}
+.mm-group[open]>summary{border-bottom-color:transparent}
+.mm-group[open]>summary::after{transform:rotate(-135deg)}
+.mm-group[open]{border-bottom:1px solid var(--border,#e5e5e5)}
+.mobile-menu .mm-links{display:grid;padding:0 0 16px}
+.mobile-menu .mm-links a{font-family:'Noto Sans JP',sans-serif;font-size:15px;font-weight:400;letter-spacing:.04em;padding:12px 4px 12px 18px;color:var(--text-secondary,var(--gray-dark,#555));border-radius:6px}
+.mobile-menu .mm-links a.active{color:var(--accent,#c4714a);font-weight:500}
+.mobile-menu a.mm-contact{display:block;margin-top:28px;padding:15px 0;text-align:center;border:1px solid var(--text-primary,var(--black,#0f0f0f));border-radius:999px;font-family:'Noto Sans JP',sans-serif;font-size:14px;letter-spacing:.14em;color:var(--text-primary,var(--black,#0f0f0f))}
+</style>
+<script id="gnav-js">
+(function(){
+  var gs=[].slice.call(document.querySelectorAll('.gn-group'));
+  function closeAll(except){gs.forEach(function(g){if(g!==except){g.classList.remove('open');g.querySelector('.gn-btn').setAttribute('aria-expanded','false');}});}
+  gs.forEach(function(g){
+    var b=g.querySelector('.gn-btn');
+    b.addEventListener('click',function(e){
+      e.stopPropagation();
+      if(e.detail>0&&window.matchMedia('(hover:hover)').matches)return;
+      var o=!g.classList.contains('open');closeAll(g);g.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));
+    });
+  });
+  document.addEventListener('click',function(){closeAll();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var ds=[].slice.call(document.querySelectorAll('.mm-group'));
+  ds.forEach(function(d){if(d.querySelector('a.active'))d.open=true;});
+  ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false;});});});
+})();
+</script>
+
+<div class="page-hero">
+  <p class="breadcrumb"><a href="/index.html">Home</a> / <a href="/blog/">ブログ</a> / セキュリティ</p>
+  <p class="eyebrow">セキュリティ</p>
+  <h1 class="page-title">IT-BCPとは？中小企業がシステム障害に備える3つの決めごと</h1>
+  <p class="meta">公開：2026年12月4日</p>
+</div>
+
+<section class="blk">
+  <div class="wrap prose">
+<p>「もし明日、予約システムやホームページが止まったら、仕事はどうなるだろう」。そう考えたことはありますか。結論から言うと、システム障害への備え（いわゆる <strong>IT-BCP</strong>）は、<strong>①止まると困るものを決める、②何時間まで止まってよいか・どこまで戻せればよいかを決める、③止まったときの動き方を決めておく</strong>、の3つから始めれば十分です。この記事では、IPA（情報処理推進機構）の「中小企業の情報セキュリティ対策ガイドライン」第4.0版をもとに、ITに詳しくない方にも分かるように整理します。</p>
+
+<h2>IT-BCPとは？ ふつうのBCPとの違い</h2>
+<p>BCP（事業継続計画）は、災害や事故が起きても、大事な仕事を止めない、または早く再開するための計画のことです。その中でも、<strong>パソコン・サーバー・ホームページ・業務システムなど、ITが止まった場合</strong>に絞って考えるものを、IT-BCPと呼ぶことがあります。</p>
+<p>IPAのガイドラインは、第4.0版への改訂の背景として、ランサムウェア（データを暗号化して使えなくする攻撃）の被害によって、影響が情報漏えいだけでなく「事業活動の停止」にまで広がっていることを挙げています。また、システムが止まる原因は攻撃だけではありません。ガイドラインでも、自然災害や情報機器の故障・不具合に対する復旧の準備不足が、システムの長期停止につながることに触れています。</p>
+<p>つまりIT-BCPは、「攻撃を防ぐ対策」とは別に、<strong>何が原因であれ止まったときにどう動くか</strong>を決めておくもの、と考えると分かりやすいと思います。2026年11月の信用金庫のシステム障害をきっかけに考えた備えは、<a href="/blog/shinkin-system-outage-prepare.html">信金システム障害（11/6）の整理と、会社の備え</a>でもまとめています。</p>
+
+<h2>決めごと1：止まると困る仕事とシステムを書き出す</h2>
+<p>最初にやることは、社内で使っているITを並べて、「止まったら何が困るか」を書き出すことです。IPAのガイドラインも、経営者が最初に、自社で起きかねない事故や、経営で最も懸念される事態を具体的に思い描くことを、対策の第一歩としています。</p>
+<p>たとえば、次のような表を作ってみます（内容は一般的な例です）。</p>
+<table class="ptable">
+<thead><tr><th>使っているもの</th><th>止まると困ること</th><th>困り度</th></tr></thead>
+<tbody>
+<tr><td>予約システム</td><td>新しい予約が入らない。今日の予約が確認できない</td><td>高い</td></tr>
+<tr><td>ホームページ</td><td>お問い合わせが届かない。お知らせが出せない</td><td>中くらい</td></tr>
+<tr><td>受発注・顧客管理の表やシステム</td><td>出荷や請求が止まる。顧客の連絡先が分からない</td><td>高い</td></tr>
+<tr><td>メール</td><td>取引先との連絡が途切れる</td><td>高い</td></tr>
+</tbody>
+</table>
+<p>ポイントは、全部を同じように守ろうとしないことです。「困り度が高い」ものから順に、次の決めごとを考えます。</p>
+
+<h2>決めごと2：目標復旧時間（RTO）と目標復旧時点（RPO）</h2>
+<p>IPAのガイドラインは、事業上重要なシステムについて、<strong>目標復旧時間（RTO）と目標復旧時点（RPO）に合わせて、バックアップの取得や手順の整備を行い、訓練で実効性を確かめる</strong>ことを挙げています。むずかしそうな言葉ですが、意味は次のとおりです。</p>
+<ul>
+<li><strong>目標復旧時間（RTO）</strong>：何時間（何日）で元に戻したいか。「予約システムは半日以内」「ホームページは2日以内」など。</li>
+<li><strong>目標復旧時点（RPO）</strong>：どの時点のデータまで戻れればよいか。毎日夜にバックアップしていれば、最悪でも「前日の夜」まで戻せる、という考え方です。</li>
+</ul>
+<p>たとえば予約データを1日分失うと困るなら、バックアップは1日1回より多く必要かもしれません。逆に、ほとんど更新しない会社案内のページなら、更新したときに控えを取る程度でも足りることがあります。数字は会社ごとに違うので、「止まると困る順」に、無理のない目標を置いてみてください。</p>
+
+<h2>システム障害に備えるバックアップの考え方</h2>
+<p>第4.0版では、はじめに取り組む「情報セキュリティ5か条」に「バックアップを取ろう！」が加わり、6か条になりました。ガイドラインのコラムでは、適切なバックアップ運用として、次の3つの段階が示されています。</p>
+<table class="ptable">
+<thead><tr><th>段階</th><th>ガイドラインで挙げられていること</th></tr></thead>
+<tbody>
+<tr><td>取得する</td><td>対象を選ぶ／取得方法・日時・間隔を検討する</td></tr>
+<tr><td>保管する</td><td>保管場所を検討する／世代管理を行う／保管期間を決める</td></tr>
+<tr><td>復旧する</td><td>復旧計画を立てる／正しく復旧できることを確認する</td></tr>
+</tbody>
+</table>
+<p>また、本格的に取り組む段階では、遠隔地を含めた保管方法や、リストア（戻す作業）の手順書の整備も挙げられています。見落としやすいのは最後の「正しく復旧できることを確認する」です。控えがあっても、戻し方が分からなければ、目標の時間内には戻せません。ホームページのバックアップの具体的な取り方は、<a href="/blog/website-backup-basics.html">ホームページのバックアップとは？何を・どこに・どれくらい取るか</a>で詳しく説明しています。</p>
+
+<h2>止まったときの動き方を「紙1枚」にまとめる</h2>
+<p>IPAのガイドラインは、インシデント（事故）が起きたときの対応を、<strong>検知・初動対応</strong>、<strong>報告・公表</strong>、<strong>復旧・再発防止</strong>の3つの段階に分けて説明しています。小さな会社なら、次のような内容を紙1枚にしておくだけでも役に立ちます。</p>
+<ol>
+<li><strong>最初に誰に知らせるか</strong>：社内の責任者、システムやホームページを作った会社、サーバー会社の連絡先。</li>
+<li><strong>止まっている間の代わりのやり方</strong>：予約は電話と紙の台帳で受ける、注文はFAXや電話に切り替える、など。</li>
+<li><strong>お客様へのお知らせ方法</strong>：ホームページが見られないときに備えて、SNSや<a href="/blog/google-business-profile-basics.html">Googleビジネスプロフィール</a>など、別の場所から知らせる手段を決めておく。</li>
+<li><strong>相談先</strong>：ガイドラインでは、IPAの「企業組織向けサイバーセキュリティ相談窓口」などが挙げられています。</li>
+</ol>
+<p>ガイドラインは、攻撃が疑われる場合の初動では被害の拡大防止を意識しつつ、機器の電源を切るなどの不用意な操作で、記録を消さないよう注意することにも触れています。慌てて自己流で直そうとせず、まず連絡、という順番を決めておくと安心です。ホームページが見られないときの原因の切り分けは、<a href="/blog/website-not-showing-causes-checklist.html">ホームページが見られない・表示されないときの原因と確認順</a>が参考になります。</p>
+
+<h2>まずは今の状態を確かめてみる</h2>
+<p>「うちのホームページは、更新やバックアップが大丈夫だろうか」と気になったら、<a href="/tools/security-check.html">ホームページのセキュリティチェック</a>（12の質問・無料・登録不要）で、簡単に振り返ることができます。入力した内容は端末の中だけで処理され、送信されません。ただし、これは簡易的なチェックで、安全を保証するものではありません。ほかの無料ツールは<a href="/tools/">ツール一覧</a>にまとめています。</p>
+<p>IT-BCPは、一度に完璧を目指すより、「止まると困るもの」を1つ選んで、戻し方と代わりのやり方を決めるところから始めるのがおすすめです。Kairosでは、ホームページや予約・業務管理システムの制作に加えて、公開後の保守プランで、更新やバックアップの確認をお手伝いしています。蟹江町や近隣の方は対面でのご相談もできますので（<a href="/area-kanie.html">蟹江町のホームページ制作</a>）、気になることがあれば、<a href="/index.html#contact">お問い合わせ</a>からお気軽にどうぞ。ヒアリングは無料です。</p>
+  </div>
+</section>
+<section class="blk" style="background:var(--bg)">
+  <div class="wrap src">
+    <p class="eyebrow">Sources</p>
+    <h2 class="h2">出典・参考</h2>
+    <ul><li><a href="https://www.ipa.go.jp/security/guide/sme/about.html" target="_blank" rel="noopener">IPA「中小企業の情報セキュリティ対策ガイドライン」（第4.0版の案内ページ）</a></li><li><a href="https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0.pdf" target="_blank" rel="noopener">IPA「中小企業の情報セキュリティ対策ガイドライン 第4.0版」本編（PDF）</a></li><li><a href="https://www.ipa.go.jp/security/support/soudan.html" target="_blank" rel="noopener">IPA「企業組織向けサイバーセキュリティ相談窓口」</a></li></ul>
+    <p class="note">この記事は、公開日時点の情報にもとづきます。最新の情報は、各出典でご確認ください。</p>
+  </div>
+</section>
+<section class="blk">
+  <div class="wrap faq">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="h2">よくあるご質問</h2>
+    <details><summary>IT-BCPは、小さな会社や個人事業でも必要ですか？</summary><p>立派な計画書を作る必要はありません。止まると困る仕事とシステム、何時間までなら止まってもよいか、止まったときの連絡と代わりのやり方、の3つを紙1枚にまとめておくだけでも、いざというときの慌て方が変わります。IPAのガイドラインも、法人だけでなく個人事業主を含む中小企業を対象にしています。</p></details><details><summary>目標復旧時間（RTO）と目標復旧時点（RPO）の違いは何ですか？</summary><p>IPAのガイドラインでは、目標復旧時間（RTO）は目標の状態まで戻すのにかかる時間、目標復旧時点（RPO）は目標とする復旧の時点（直近のバックアップの時点）と説明されています。「何時間で戻すか」と「どの時点のデータまで戻せればよいか」の違いです。</p></details><details><summary>バックアップを取っていれば、システム障害の備えは十分ですか？</summary><p>バックアップは大切な土台ですが、それだけでは足りないことがあります。実際に戻せるかの確認、戻すまでの間の代わりのやり方、お客様や取引先への連絡方法も、あわせて決めておくと安心です。</p></details>
+  </div>
+</section>
+<section class="blk" style="background:var(--bg)">
+  <div class="wrap">
+    <p class="eyebrow">Related</p>
+    <h2 class="h2">あわせて読みたい</h2>
+    <ul class="plist"><li><div class="m">2026年11月30日<b>セキュリティ</b></div><a class="t" href="/blog/php-82-end-of-support-migration.html">PHP 8.2のサポート終了は2026年12月31日｜移行の進め方と確認すること</a></li><li><div class="m">2026年11月20日<b>セキュリティ</b></div><a class="t" href="/blog/website-not-showing-causes-checklist.html">ホームページが見られない・表示されないときの原因と確認順</a></li><li><div class="m">2026年11月16日<b>セキュリティ</b></div><a class="t" href="/blog/wordpress-update-how-to.html">WordPressの更新方法｜失敗しないための手順と、更新前に確認したいこと</a></li></ul>
+    <p class="note"><a href="/blog/">ブログの一覧へ</a></p>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap">
+    <p>ホームページやシステムのお困りごとを、お聞かせください。<br>ヒアリングとお見積りは無料です。ご返信は通常2営業日以内です。</p>
+    <a href="https://lin.ee/SvN5SIm" target="_blank" rel="noopener" class="btn">LINEで相談する →</a>
+    <p class="sub">フォームからのご相談は<a href="/index.html#contact">こちら</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-bottom">
+    <div class="footer-logo">Kairos <span>Web Production</span></div>
+    <nav class="footer-nav">
+      <a href="/lp.html">サイト（LP）制作</a><a href="/corporate.html">コーポレートサイト</a><a href="/ec.html">EC（ネットショップ）</a><a href="/system.html">システム開発</a>
+    <a href="/blog/">ブログ</a>
+    <a href="/tools/">セキュリティ診断</a>
+    </nav>
+    <span class="footer-copy">© 2026 Kairos Web Production.</span>
+  </div>
+</footer>
+<script>function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}</script>
+</body>
+</html>

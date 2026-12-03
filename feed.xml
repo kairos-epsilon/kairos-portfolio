@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 02 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>IT-BCPとは？中小企業がシステム障害に備える3つの決めごと</title>
+    <link>https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html</guid>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+    <category>セキュリティ</category>
+    <description>システムやホームページが止まったとき、仕事をどう続けるかを決めておくのがIT-BCPの考え方です。IPAのガイドラインをもとに、目標復旧時間・バックアップ・止まったときの動き方を、中小企業向けにやさしく整理します。</description>
+  </item>
   <item>
     <title>ホームページから問い合わせが来ない？増やすために見直したい導線とフォーム</title>
     <link>https://kairos-web.jp/blog/increase-website-inquiries.html</link>
