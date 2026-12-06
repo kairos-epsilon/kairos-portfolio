@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 04 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>Movable Typeの脆弱性（2026年12月）｜対象の版と対処の手順</title>
+    <link>https://kairos-web.jp/blog/movable-type-vulnerability-december-2026.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/movable-type-vulnerability-december-2026.html</guid>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+    <category>ニュース解説</category>
+    <description>2026年12月1日に公表されたMovable Typeの脆弱性（CVE-2026-125615）を解説。対象の版、修正版、すぐ更新できないときの回避策、確認したいことをまとめます。</description>
+  </item>
   <item>
     <title>IT-BCPとは？中小企業がシステム障害に備える3つの決めごと</title>
     <link>https://kairos-web.jp/blog/it-bcp-small-business-system-outage.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
     <category>セキュリティ</category>
     <description>自社のホームページに「保護されていない通信」や「送信しようとしている情報は保護されません」と表示される。意味と原因、運営者が確認する手順を、https化や証明書の期限を含めてやさしく解説します。</description>
-  </item>
-  <item>
-    <title>ホームページ制作を頼む前に決めておきたい5つのこと</title>
-    <link>https://kairos-web.jp/blog/hp-order-checklist.html</link>
-    <guid isPermaLink="true">https://kairos-web.jp/blog/hp-order-checklist.html</guid>
-    <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-    <category>ホームページ制作</category>
-    <description>ホームページ制作を依頼する前に、目的・予算・素材・更新・連絡の5つを整理しておくと、見積りも進行もスムーズになります。初めての方向けに、決め方のポイントをまとめました。</description>
   </item>
 </channel>
 </rss>
