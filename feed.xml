@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 07 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>年末年始の休み前に｜ホームページのセキュリティ確認と連絡先の準備</title>
+    <link>https://kairos-web.jp/blog/year-end-holiday-website-security-check.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/year-end-holiday-website-security-check.html</guid>
+    <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
+    <category>セキュリティ</category>
+    <description>年末年始の長期休暇の前後に、小さな会社がホームページで確認したいことを、IPAの長期休暇向け対策をもとに整理します。休み前の更新・連絡体制・お知らせと、休み明けの点検の順番を紹介します。</description>
+  </item>
   <item>
     <title>Movable Typeの脆弱性（2026年12月）｜対象の版と対処の手順</title>
     <link>https://kairos-web.jp/blog/movable-type-vulnerability-december-2026.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
     <category>セキュリティ</category>
     <description>2026年10月に公表されたPHPの脆弱性「PHP2shell」を、IPAとphp.netの情報をもとにやさしく解説。何が問題か、誰が対象か、修正版、いまやることを整理しました。</description>
-  </item>
-  <item>
-    <title>「保護されていない通信」「送信しようとしている情報は保護されません」と出たら</title>
-    <link>https://kairos-web.jp/blog/not-secure-warning-https.html</link>
-    <guid isPermaLink="true">https://kairos-web.jp/blog/not-secure-warning-https.html</guid>
-    <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-    <category>セキュリティ</category>
-    <description>自社のホームページに「保護されていない通信」や「送信しようとしている情報は保護されません」と表示される。意味と原因、運営者が確認する手順を、https化や証明書の期限を含めてやさしく解説します。</description>
   </item>
 </channel>
 </rss>
