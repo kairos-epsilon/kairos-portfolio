@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 09 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>ホームページの保守は必要？公開後にやることと月額費用の考え方</title>
+    <link>https://kairos-web.jp/blog/website-maintenance-necessity-cost.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/website-maintenance-necessity-cost.html</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0900</pubDate>
+    <category>ホームページ制作</category>
+    <description>ホームページは公開して終わりではありません。ドメインやサーバーの更新、ソフトの更新、バックアップ、内容の見直しなど、公開後にやることと、自社で行うか保守を頼むかの分け方、月額費用の考え方をまとめます。</description>
+  </item>
   <item>
     <title>年末年始の休み前に｜ホームページのセキュリティ確認と連絡先の準備</title>
     <link>https://kairos-web.jp/blog/year-end-holiday-website-security-check.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
     <category>セキュリティ</category>
     <description>ホームページが改ざんされたとき、まず何をすればよいか。警察庁の案内にもとづき、初動対応の手順と、日頃の備え、相談先を、非専門家の方にも分かるように整理しました。</description>
-  </item>
-  <item>
-    <title>PHP2shell（PHPの脆弱性）とは？何が問題で、何をすればいい？</title>
-    <link>https://kairos-web.jp/blog/php2shell-explained.html</link>
-    <guid isPermaLink="true">https://kairos-web.jp/blog/php2shell-explained.html</guid>
-    <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-    <category>セキュリティ</category>
-    <description>2026年10月に公表されたPHPの脆弱性「PHP2shell」を、IPAとphp.netの情報をもとにやさしく解説。何が問題か、誰が対象か、修正版、いまやることを整理しました。</description>
   </item>
 </channel>
 </rss>
