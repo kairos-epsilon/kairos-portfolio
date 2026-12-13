@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 11 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>.NET Frameworkの脆弱性（2026年12月）｜Windowsサーバーの確認点</title>
+    <link>https://kairos-web.jp/blog/dotnet-framework-vulnerability-december-2026.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/dotnet-framework-vulnerability-december-2026.html</guid>
+    <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+    <category>ニュース解説</category>
+    <description>国内でも被害の報告がある.NET Frameworkの脆弱性（CVE-2026-142748）を、IT担当でない方向けに解説。対象になる構成、更新の適用と再起動、確認したいことをまとめます。</description>
+  </item>
   <item>
     <title>ホームページの保守は必要？公開後にやることと月額費用の考え方</title>
     <link>https://kairos-web.jp/blog/website-maintenance-necessity-cost.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
     <category>セキュリティ</category>
     <description>WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。</description>
-  </item>
-  <item>
-    <title>ホームページが改ざん・乗っ取りされたら？初動対応と日頃の備え</title>
-    <link>https://kairos-web.jp/blog/website-hacked-what-to-do.html</link>
-    <guid isPermaLink="true">https://kairos-web.jp/blog/website-hacked-what-to-do.html</guid>
-    <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-    <category>セキュリティ</category>
-    <description>ホームページが改ざんされたとき、まず何をすればよいか。警察庁の案内にもとづき、初動対応の手順と、日頃の備え、相談先を、非専門家の方にも分かるように整理しました。</description>
   </item>
 </channel>
 </rss>
