@@ -40,6 +40,7 @@
 
 ## ブログ
 - [Kairos ブログ](https://kairos-web.jp/blog/): ホームページ制作・システム開発・SEO・セキュリティ・業務効率化の話題。出典を確かめて公開しています
+- [ホームページはいつ作り直す？リニューアルの時期を見極める6つのサイン](https://kairos-web.jp/blog/website-renewal-timing-signs.html): ホームページのリニューアルは何年ごとにするべきか。スマホで見づらい、更新できない、古いPHPが動いているなど、作り直すかどうかを判断する6つのサインと、修正で済ませる場合の考え方、進め方をまとめます。
 - [.NET Frameworkの脆弱性（2026年12月）｜Windowsサーバーの確認点](https://kairos-web.jp/blog/dotnet-framework-vulnerability-december-2026.html): 国内でも被害の報告がある.NET Frameworkの脆弱性（CVE-2026-142748）を、IT担当でない方向けに解説。対象になる構成、更新の適用と再起動、確認したいことをまとめます。
 - [ホームページの保守は必要？公開後にやることと月額費用の考え方](https://kairos-web.jp/blog/website-maintenance-necessity-cost.html): ホームページは公開して終わりではありません。ドメインやサーバーの更新、ソフトの更新、バックアップ、内容の見直しなど、公開後にやることと、自社で行うか保守を頼むかの分け方、月額費用の考え方をまとめます。
 - [年末年始の休み前に｜ホームページのセキュリティ確認と連絡先の準備](https://kairos-web.jp/blog/year-end-holiday-website-security-check.html): 年末年始の長期休暇の前後に、小さな会社がホームページで確認したいことを、IPAの長期休暇向け対策をもとに整理します。休み前の更新・連絡体制・お知らせと、休み明けの点検の順番を紹介します。
@@ -54,7 +55,6 @@
 - [LP・コーポレートサイト・ECサイトの違いは？ホームページの種類と選び方](https://kairos-web.jp/blog/lp-corporate-ec-difference.html): ホームページ制作で迷いやすい、LP（ランディングページ）・コーポレートサイト・ECサイトの違いを、目的別に整理しました。どれを作ればよいか、判断の目安と費用感の考え方も紹介します。
 - [WordPressの更新方法｜失敗しないための手順と、更新前に確認したいこと](https://kairos-web.jp/blog/wordpress-update-how-to.html): WordPressの更新は、バックアップ、プラグインとテーマの確認、更新、表示の確認の順で進めます。公式の説明をもとに、初心者向けに手順と、止まったときの対処を整理しました。
 - [SSL証明書の有効期間が200日に｜期限切れを防ぐホームページの確認ポイント](https://kairos-web.jp/blog/ssl-certificate-validity-200-days.html): SSL証明書の最大有効期間は2026年3月から200日になり、2027年に100日、2029年に47日へ短くなります。期限切れで警告が出るのを防ぐために、ホームページの運営者が確認したいことを整理します。
-- [IPAの中小企業向けガイドライン第4.0版｜ホームページ運用の自己診断項目を解説](https://kairos-web.jp/blog/ipa-sme-guideline-website-check.html): IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版で、バックアップが加わり6か条に。自社診断に追加された「ウェブサイトを安全に運用する」の見方を、やさしく整理します。
 
 ## 問い合わせ
 - 公式LINE: https://lin.ee/SvN5SIm

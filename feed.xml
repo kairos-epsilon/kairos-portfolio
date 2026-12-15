@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Mon, 14 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>ホームページはいつ作り直す？リニューアルの時期を見極める6つのサイン</title>
+    <link>https://kairos-web.jp/blog/website-renewal-timing-signs.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/website-renewal-timing-signs.html</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+    <category>ホームページ制作</category>
+    <description>ホームページのリニューアルは何年ごとにするべきか。スマホで見づらい、更新できない、古いPHPが動いているなど、作り直すかどうかを判断する6つのサインと、修正で済ませる場合の考え方、進め方をまとめます。</description>
+  </item>
   <item>
     <title>.NET Frameworkの脆弱性（2026年12月）｜Windowsサーバーの確認点</title>
     <link>https://kairos-web.jp/blog/dotnet-framework-vulnerability-december-2026.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Mon, 02 Nov 2026 09:00:00 +0900</pubDate>
     <category>SEO・集客</category>
     <description>Googleマップや検索で「近くのお店」として見つけてもらうための Googleビジネスプロフィール。最初に整えたい5つのポイントと、出張型の方の「サービス提供地域」の設定を、やさしく解説します。</description>
-  </item>
-  <item>
-    <title>WordPressのPHPバージョン確認方法｜管理画面で調べて、更新が必要か判断する</title>
-    <link>https://kairos-web.jp/blog/wordpress-php-version-check.html</link>
-    <guid isPermaLink="true">https://kairos-web.jp/blog/wordpress-php-version-check.html</guid>
-    <pubDate>Sat, 31 Oct 2026 09:00:00 +0900</pubDate>
-    <category>セキュリティ</category>
-    <description>WordPressのPHPバージョンは、管理画面の「サイトヘルス」で確認できます。確認の手順と、更新が必要かどうかの目安、PHP2shellやwp2shellの影響を、IPAの情報で整理します。</description>
   </item>
 </channel>
 </rss>
