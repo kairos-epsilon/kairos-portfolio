@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方</title>
+    <link>https://kairos-web.jp/blog/website-admin-panel-self-update.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/website-admin-panel-self-update.html</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+    <category>システム開発</category>
+    <description>お知らせや営業日の変更を、そのたびに制作会社へ頼むのは大変です。ホームページの管理画面とは何か、WordPressとの違い、作る前に決めること、運用の注意点を整理しました。</description>
+  </item>
   <item>
     <title>SSL証明書の失効（12月19日）｜ホームページの確認と入れ替え</title>
     <link>https://kairos-web.jp/blog/ssl-certificate-revocation-december-19-2026.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Fri, 06 Nov 2026 09:00:00 +0900</pubDate>
     <category>セキュリティ</category>
     <description>ホームページの管理画面やサーバーのパスワードは、乗っ取りの入口になりやすい場所です。使い回しをやめる、長くする、二段階認証を使うなど、今日からできる守り方を初心者向けに整理しました。</description>
-  </item>
-  <item>
-    <title>ホームページのバックアップとは？何を・どこに・どれくらい取るか</title>
-    <link>https://kairos-web.jp/blog/website-backup-basics.html</link>
-    <guid isPermaLink="true">https://kairos-web.jp/blog/website-backup-basics.html</guid>
-    <pubDate>Tue, 03 Nov 2026 09:00:00 +0900</pubDate>
-    <category>セキュリティ</category>
-    <description>ホームページのバックアップは、改ざんや更新の失敗に備える基本の対策です。何を、どこに、どれくらいの頻度で取ればよいか、戻せるかの確認方法まで、初心者向けに整理しました。</description>
   </item>
 </channel>
 </rss>

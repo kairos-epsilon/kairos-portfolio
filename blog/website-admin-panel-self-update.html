@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方｜Kairos ブログ</title>
+<meta name="description" content="お知らせや営業日の変更を、そのたびに制作会社へ頼むのは大変です。ホームページの管理画面とは何か、WordPressとの違い、作る前に決めること、運用の注意点を整理しました。">
+<link rel="canonical" href="https://kairos-web.jp/blog/website-admin-panel-self-update.html">
+<link rel="alternate" type="application/rss+xml" title="Kairos ブログ" href="/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Kairos">
+<meta property="og:title" content="ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方｜Kairos ブログ">
+<meta property="og:description" content="お知らせや営業日の変更を、そのたびに制作会社へ頼むのは大変です。ホームページの管理画面とは何か、WordPressとの違い、作る前に決めること、運用の注意点を整理しました。">
+<meta property="og:url" content="https://kairos-web.jp/blog/website-admin-panel-self-update.html">
+<meta property="og:image" content="https://kairos-web.jp/assets/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方｜Kairos ブログ">
+<meta name="twitter:description" content="お知らせや営業日の変更を、そのたびに制作会社へ頼むのは大変です。ホームページの管理画面とは何か、WordPressとの違い、作る前に決めること、運用の注意点を整理しました。">
+<meta name="twitter:image" content="https://kairos-web.jp/assets/ogp.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://kairos-web.jp/blog/website-admin-panel-self-update.html#post","mainEntityOfPage":"https://kairos-web.jp/blog/website-admin-panel-self-update.html","url":"https://kairos-web.jp/blog/website-admin-panel-self-update.html","headline":"ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方","description":"お知らせや営業日の変更を、そのたびに制作会社へ頼むのは大変です。ホームページの管理画面とは何か、WordPressとの違い、作る前に決めること、運用の注意点を整理しました。","inLanguage":"ja","image":"https://kairos-web.jp/assets/ogp.png","datePublished":"2026-12-21","dateModified":"2026-12-21","articleSection":"システム開発","author":{"@id":"https://kairos-web.jp/#business"},"publisher":{"@id":"https://kairos-web.jp/#business"},"isPartOf":{"@id":"https://kairos-web.jp/#website"},"keywords":"管理画面, お知らせ更新, システム開発, ホームページ運用, 中小企業"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kairos-web.jp/"},{"@type":"ListItem","position":2,"name":"ブログ","item":"https://kairos-web.jp/blog/"},{"@type":"ListItem","position":3,"name":"ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方","item":"https://kairos-web.jp/blog/website-admin-panel-self-update.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"管理画面があれば、ホームページの内容は全部自分で変えられますか？","acceptedAnswer":{"@type":"Answer","text":"管理画面で変えられるのは、あらかじめ「ここは自分で更新する」と決めた部分です。お知らせ、営業日、料金表などを対象にするのが一般的で、全体のデザインや構成の変更は、別途の修正になることがあります。"}},{"@type":"Question","name":"管理画面は、パソコンが苦手でも使えますか？","acceptedAnswer":{"@type":"Answer","text":"更新する項目を絞り、入力欄とボタンだけの分かりやすい画面にすれば、使いやすくできます。作る前に、誰がどんな更新をするのかを伝えておくと、画面の作りに反映できます。"}},{"@type":"Question","name":"管理画面を付けると、セキュリティが心配になりませんか？","acceptedAnswer":{"@type":"Answer","text":"ログインできる画面が増える分、パスワードの管理や更新、バックアップの確認が大切になります。長く安全に使うには、公開後の保守とあわせて考えるのがおすすめです。"}}]}
+</script>
+<style>
+:root{--black:#0f0f0f;--gray-dark:#444;--gray:#888;--border:#e8e8e8;--bg:#fafafa;--white:#fff;--accent:#c4714a;--accent-light:#f0e8e3}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Noto Sans JP',sans-serif;font-weight:300;background:var(--white);color:var(--black);overflow-x:hidden}
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);height:60px;display:flex;align-items:center;padding:0 48px;justify-content:space-between}
+.header-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:600;letter-spacing:.06em;color:var(--black);text-decoration:none}
+.header-logo span{color:var(--accent)}
+nav{display:flex;gap:32px;align-items:center}
+nav a{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray);text-decoration:none;transition:color .2s}
+nav a:hover,nav a.active{color:var(--black)}
+.nav-contact{border:1px solid var(--black);padding:7px 18px;font-size:10px;letter-spacing:.14em;color:var(--black)!important}
+.nav-contact:hover{background:var(--black);color:var(--white)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none}
+.hamburger span{width:20px;height:1px;background:var(--black);display:block}
+.mobile-menu{position:fixed;inset:0;background:var(--white);z-index:150;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:36px;transform:translateX(100%);transition:transform .35s ease}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{font-family:'Playfair Display',serif;font-size:28px;color:var(--black);text-decoration:none}
+.mobile-close{position:absolute;top:18px;right:24px;background:none;border:none;font-size:24px;cursor:pointer;color:var(--gray)}
+
+.page-hero{padding:120px 48px 64px;border-bottom:1px solid var(--border);background:var(--bg)}
+.breadcrumb{font-size:11px;letter-spacing:.12em;color:var(--gray);margin-bottom:20px}
+.breadcrumb a{color:var(--gray);text-decoration:none}.breadcrumb a:hover{color:var(--black)}
+.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:'';width:24px;height:1px;background:var(--accent)}
+.page-title{font-family:'Playfair Display','Noto Sans JP',serif;font-size:clamp(26px,4vw,44px);font-weight:400;line-height:1.45;margin-bottom:20px}
+.page-desc{font-size:13px;line-height:2.2;color:var(--gray-dark);max-width:640px}
+.work-badge{display:inline-block;font-size:10px;font-weight:500;letter-spacing:.1em;padding:3px 12px;border-radius:99px;margin-bottom:16px;border:1px solid;line-height:1.6}
+.work-badge.is-deliv{background:var(--accent);color:#fff;border-color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 48px}
+section.blk{padding:80px 0;border-bottom:1px solid var(--border)}
+.h2{font-family:'Playfair Display','Noto Sans JP',serif;font-size:clamp(22px,3vw,30px);font-weight:400;line-height:1.5;margin-bottom:12px}
+.h2 em{font-style:italic;color:var(--accent)}
+.lead{font-size:13px;line-height:2.2;color:var(--gray-dark);max-width:700px}
+.shot{border:1px solid var(--border);background:var(--bg);overflow:hidden}
+.shot img{width:100%;height:auto;display:block}
+.spec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border);margin-top:2px}
+.spec-item{background:var(--bg);padding:18px 22px}
+.spec-label{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.spec-value{font-size:12px;color:var(--gray-dark);line-height:1.8}
+.ps{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--border);margin-top:28px}
+.ps>div{background:var(--white);padding:36px}
+.ps h3{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:16px;font-weight:500}
+.ps p{font-size:12px;line-height:2.1;color:var(--gray-dark)}
+.craft{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--border);margin-top:28px}
+.craft>div{background:var(--white);padding:32px 34px}
+.craft h4{font-size:14px;font-weight:500;line-height:1.7;margin-bottom:10px}
+.craft h4 span{display:block;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:8px;font-weight:400}
+.craft p{font-size:12px;line-height:2.1;color:var(--gray-dark)}
+.tech-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px}
+.tech-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--border);padding:4px 11px;color:var(--gray)}
+.btn{display:inline-block;background:var(--black);color:#fff;padding:14px 36px;font-size:11px;letter-spacing:.16em;text-decoration:none;transition:background .25s}
+.btn:hover{background:var(--accent)}
+.btn.ghost{background:transparent;color:var(--black);border:1px solid var(--black)}
+.btn.ghost:hover{background:var(--black);color:#fff}
+.site-link{margin-top:28px}
+.credit{font-size:11px;line-height:2;color:var(--gray);margin-top:20px}
+.cta{padding:72px 0;text-align:center}
+.cta p{font-size:13px;line-height:2.1;color:var(--gray-dark);margin-bottom:24px}
+.cta .sub{font-size:11px;color:var(--gray);margin:20px 0 0}
+.cta .sub a{color:var(--gray-dark)}
+footer{background:var(--black);color:#fff;padding:48px;border-top:1px solid rgba(255,255,255,.08)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center}
+.footer-logo{font-family:'Playfair Display',serif;font-size:18px;font-weight:600;letter-spacing:.06em}.footer-logo span{color:var(--accent)}
+.footer-copy{font-size:11px;color:rgba(255,255,255,.25)}
+.footer-nav{display:flex;gap:24px}.footer-nav a{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);text-decoration:none}.footer-nav a:hover{color:#fff}
+@media(max-width:960px){
+ header{padding:0 24px}nav{display:none}.hamburger{display:flex}
+ .page-hero{padding:100px 24px 48px}.wrap{padding:0 24px}section.blk{padding:56px 0}
+ .spec-grid{grid-template-columns:1fr}.ps{grid-template-columns:1fr}.ps>div{padding:28px 24px}
+ .craft{grid-template-columns:1fr}.craft>div{padding:26px 24px}
+ .footer-bottom{flex-direction:column;gap:20px;text-align:center}.footer-nav{flex-wrap:wrap;justify-content:center}footer{padding:40px 24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.prose p{font-size:13px;line-height:2.2;color:var(--gray-dark);max-width:760px;margin-top:16px}.prose h2{font-family:'Playfair Display','Noto Sans JP',serif;font-size:clamp(20px,2.6vw,26px);font-weight:400;line-height:1.6;margin-top:48px;max-width:760px}.prose h3{font-size:15px;font-weight:500;line-height:1.8;margin-top:32px;max-width:760px}.prose ul,.prose ol{margin:16px 0 0 1.2em;max-width:760px}.prose li{font-size:13px;line-height:2.2;color:var(--gray-dark)}.prose a,.src a,.lead a,.note a{color:var(--accent)}.prose blockquote{border-left:2px solid var(--accent);padding:4px 0 4px 18px;margin:20px 0 0;max-width:760px}.prose table{width:100%;max-width:760px;border-collapse:collapse;margin-top:24px;font-size:12px}.prose th,.prose td{border-bottom:1px solid var(--border);padding:12px 10px;text-align:left;line-height:1.9;color:var(--gray-dark)}.prose th{font-weight:500;color:var(--black)}.meta{font-size:11px;color:var(--gray);margin-top:20px;letter-spacing:.06em}.src li{font-size:12px;line-height:2.1;color:var(--gray-dark);margin-left:1.2em}.faq details{border-bottom:1px solid var(--border);padding:18px 0}.faq summary{cursor:pointer;font-size:14px;font-weight:500;line-height:1.8}.faq details p{font-size:12px;line-height:2.1;color:var(--gray-dark);margin-top:10px}.note{font-size:11px;color:var(--gray);line-height:2;margin-top:16px}.plist{list-style:none;margin:28px 0 0;padding:0;max-width:860px}.plist li{border-bottom:1px solid var(--border);padding:22px 0}.plist a.t{font-size:16px;font-weight:500;line-height:1.7;color:var(--black);text-decoration:none}.plist a.t:hover{color:var(--accent)}.plist .m{font-size:10px;letter-spacing:.12em;color:var(--gray);margin-bottom:6px}.plist .m b{color:var(--accent);font-weight:500;margin-left:10px}.plist p{font-size:12px;line-height:2;color:var(--gray-dark);margin-top:6px}.pin{background:var(--bg);padding:22px 24px;margin-top:28px;max-width:860px}.pin .m{font-size:10px;letter-spacing:.2em;color:var(--accent);margin-bottom:6px}</style>
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0D5FE87BBJ"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-0D5FE87BBJ');
+</script>
+<!-- Microsoft Clarity -->
+<script>
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","z6cmrb2gry");
+</script>
+</head>
+<body>
+<header>
+  <a href="/index.html" class="header-logo">Kairos <span>Web Production</span></a>
+  <nav class="gnav" aria-label="メインメニュー">
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">制作実績<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/lp.html">サイト（LP）制作</a><a href="/corporate.html">コーポレートサイト</a><a href="/ec.html">EC（ネットショップ）</a><a href="/system.html">システム開発</a></div></div></div>
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">料金・サービス<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/index.html#pricing">料金</a><a href="/index.html#maintenance">保守・運用</a><a href="/index.html#logistics">運送・物流業の方へ</a><a href="/index.html#faq">FAQ</a></div></div></div>
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">ブログ・診断<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/blog/">ブログ</a><a href="/tools/">セキュリティ診断</a></div></div></div>
+  <div class="gn-group"><button type="button" class="gn-btn" aria-expanded="false" aria-haspopup="true">Kairosについて<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="gn-panel"><div class="gn-panel-in"><a href="/index.html#message">代表挨拶</a><a href="/index.html#company">運営者情報</a></div></div></div>
+  <a href="https://lin.ee/SvN5SIm" target="_blank" rel="noopener" class="nav-contact">Contact</a>
+</nav>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="メニューを開く"><span></span><span></span><span></span></button>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()" aria-label="メニューを閉じる">✕</button>
+  <div class="mm-wrap">
+    <a class="mm-home" href="/index.html" onclick="toggleMenu()">ホーム</a>
+    <details class="mm-group"><summary>制作実績</summary><div class="mm-links"><a href="/lp.html" onclick="toggleMenu()">サイト（LP）制作</a><a href="/corporate.html" onclick="toggleMenu()">コーポレートサイト</a><a href="/ec.html" onclick="toggleMenu()">EC（ネットショップ）</a><a href="/system.html" onclick="toggleMenu()">システム開発</a></div></details>
+    <details class="mm-group"><summary>料金・サービス</summary><div class="mm-links"><a href="/index.html#pricing" onclick="toggleMenu()">料金</a><a href="/index.html#maintenance" onclick="toggleMenu()">保守・運用</a><a href="/index.html#logistics" onclick="toggleMenu()">運送・物流業の方へ</a><a href="/index.html#faq" onclick="toggleMenu()">FAQ</a></div></details>
+    <details class="mm-group"><summary>ブログ・診断</summary><div class="mm-links"><a href="/blog/" onclick="toggleMenu()">ブログ</a><a href="/tools/" onclick="toggleMenu()">セキュリティ診断</a></div></details>
+    <details class="mm-group"><summary>Kairosについて</summary><div class="mm-links"><a href="/index.html#message" onclick="toggleMenu()">代表挨拶</a><a href="/index.html#company" onclick="toggleMenu()">運営者情報</a></div></details>
+    <a onclick="toggleMenu()" href="https://lin.ee/SvN5SIm" target="_blank" rel="noopener" class="mm-contact">Contact</a>
+  </div>
+</div>
+<style id="gnav-css">
+.gnav{display:flex;align-items:center;gap:30px}
+@media (max-width:960px){.gnav{display:none}}
+.gn-group{position:relative}
+.gn-btn{font-family:'Noto Sans JP',sans-serif;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:none;color:var(--text-muted,var(--gray,#888));background:none;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:12px 2px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.gn-btn svg{width:10px;height:10px;transition:transform .25s}
+.gn-group:has(a.active)>.gn-btn{color:var(--text-primary,var(--black,#0f0f0f));border-bottom-color:var(--accent,#c4714a)}
+.gn-btn:hover,.gn-group.open>.gn-btn{color:var(--text-primary,var(--black,#0f0f0f))}
+.gn-group.open>.gn-btn svg{transform:rotate(180deg)}
+.gn-panel{position:absolute;top:100%;left:50%;min-width:210px;padding-top:10px;transform:translate(-50%,6px);opacity:0;visibility:hidden;transition:opacity .2s,transform .25s,visibility .2s;z-index:210}
+.gn-panel-in{background:#fff;border:1px solid var(--border,#e5e5e5);border-radius:10px;box-shadow:0 14px 44px rgba(0,0,0,.13);padding:8px}
+.gn-group.open>.gn-panel{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (hover:hover){.gn-group:hover>.gn-panel{opacity:1;visibility:visible;transform:translate(-50%,0)}.gn-group:hover>.gn-btn{color:var(--text-primary,var(--black,#0f0f0f))}.gn-group:hover>.gn-btn svg{transform:rotate(180deg)}}
+.gn-panel a{display:block;padding:11px 16px;border-radius:6px;font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:400;letter-spacing:.04em;text-transform:none;white-space:nowrap;color:var(--text-primary,var(--black,#0f0f0f))!important;transition:background .2s,color .2s}
+.gn-panel a::after{display:none!important}
+.gn-panel a:hover{background:rgba(196,113,74,.09);color:var(--accent,#c4714a)!important}
+.gn-panel a.active{color:var(--accent,#c4714a)!important;font-weight:500}
+.mobile-menu{display:flex;flex-direction:column;align-items:center;justify-content:safe center;overflow-y:auto;padding:72px 0 40px;gap:0}
+.mm-wrap{width:min(88vw,380px)}
+.mm-home,.mm-group>summary{display:flex;justify-content:space-between;align-items:center;padding:19px 4px;font-family:'Playfair Display','Noto Sans JP',serif;font-size:20px;font-weight:400;color:var(--text-primary,var(--black,#0f0f0f));border-bottom:1px solid var(--border,#e5e5e5);cursor:pointer;list-style:none}
+.mm-group>summary::-webkit-details-marker{display:none}
+.mm-group>summary::after{content:'';width:8px;height:8px;margin-right:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);transition:transform .3s}
+.mm-group[open]>summary{border-bottom-color:transparent}
+.mm-group[open]>summary::after{transform:rotate(-135deg)}
+.mm-group[open]{border-bottom:1px solid var(--border,#e5e5e5)}
+.mobile-menu .mm-links{display:grid;padding:0 0 16px}
+.mobile-menu .mm-links a{font-family:'Noto Sans JP',sans-serif;font-size:15px;font-weight:400;letter-spacing:.04em;padding:12px 4px 12px 18px;color:var(--text-secondary,var(--gray-dark,#555));border-radius:6px}
+.mobile-menu .mm-links a.active{color:var(--accent,#c4714a);font-weight:500}
+.mobile-menu a.mm-contact{display:block;margin-top:28px;padding:15px 0;text-align:center;border:1px solid var(--text-primary,var(--black,#0f0f0f));border-radius:999px;font-family:'Noto Sans JP',sans-serif;font-size:14px;letter-spacing:.14em;color:var(--text-primary,var(--black,#0f0f0f))}
+</style>
+<script id="gnav-js">
+(function(){
+  var gs=[].slice.call(document.querySelectorAll('.gn-group'));
+  function closeAll(except){gs.forEach(function(g){if(g!==except){g.classList.remove('open');g.querySelector('.gn-btn').setAttribute('aria-expanded','false');}});}
+  gs.forEach(function(g){
+    var b=g.querySelector('.gn-btn');
+    b.addEventListener('click',function(e){
+      e.stopPropagation();
+      if(e.detail>0&&window.matchMedia('(hover:hover)').matches)return;
+      var o=!g.classList.contains('open');closeAll(g);g.classList.toggle('open',o);b.setAttribute('aria-expanded',String(o));
+    });
+  });
+  document.addEventListener('click',function(){closeAll();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var ds=[].slice.call(document.querySelectorAll('.mm-group'));
+  ds.forEach(function(d){if(d.querySelector('a.active'))d.open=true;});
+  ds.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)ds.forEach(function(o){if(o!==d)o.open=false;});});});
+})();
+</script>
+
+<div class="page-hero">
+  <p class="breadcrumb"><a href="/index.html">Home</a> / <a href="/blog/">ブログ</a> / システム開発</p>
+  <p class="eyebrow">システム開発</p>
+  <h1 class="page-title">ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方</h1>
+  <p class="meta">公開：2026年12月21日</p>
+</div>
+
+<section class="blk">
+  <div class="wrap prose">
+<p>「営業日が変わったので、お知らせを載せたい」「料金表の数字を1か所だけ直したい」。ホームページを持っていると、こうした小さな更新は何度も出てきます。そのたびに制作会社へ連絡するのは、お互いに手間がかかります。そこで出てくるのが<strong>管理画面</strong>です。この記事では、ホームページの管理画面とは何か、何を決めて作ればよいかを、ITに詳しくない方向けに整理します。</p>
+
+<h2>ホームページの管理画面とは</h2>
+<p>管理画面とは、ホームページの内容を<strong>自分たちで書き換えるための、ログインが必要な専用ページ</strong>のことです。見に来る人が使う画面とは別に用意されていて、IDとパスワードでログインした人だけが使えます。</p>
+<p>たとえば、次のような更新を、HTMLなどの知識がなくても行えるようにします。</p>
+<ul>
+<li>お知らせ・新着情報の追加と削除</li>
+<li>営業日・営業時間・臨時休業の変更</li>
+<li>料金表やメニューの数字の修正</li>
+<li>スタッフ紹介や商品一覧の入れ替え</li>
+<li>予約や問い合わせの一覧の確認</li>
+</ul>
+<p>管理画面が必要かどうかは、「更新の頻度」で考えると決めやすくなります。年に1〜2回しか変えない内容なら、そのつど修正を依頼するほうが安く済むこともあります。</p>
+
+<h2>管理画面があるとよいホームページ、なくてもよいホームページ</h2>
+<table class="ptable">
+<thead>
+<tr><th>状況</th><th>管理画面</th></tr>
+</thead>
+<tbody>
+<tr><td>お知らせや営業日を月に何度も変える</td><td>あると便利</td></tr>
+<tr><td>商品・施工事例・スタッフを自分で増やしたい</td><td>あると便利</td></tr>
+<tr><td>予約・会員・問い合わせを一覧で管理したい</td><td>必要になりやすい</td></tr>
+<tr><td>内容はほとんど変わらない名刺代わりのページ</td><td>なくても困らない</td></tr>
+</tbody>
+</table>
+<p>「いつか使うかも」で付けるより、<strong>今、実際に更新している作業は何か</strong>を書き出してみるのがおすすめです。</p>
+
+<h2>WordPressと、オリジナルの管理画面の違い</h2>
+<p>管理画面を持つ方法として、よく使われるのがWordPressです。世の中で広く使われていて、テンプレートも多く、手早く始められる良さがあります。一方で、機能が多い分、更新する人にとっては画面が複雑に感じられることがあります。また、本体やプラグインの更新を続ける必要があります。</p>
+<p>オリジナルの管理画面は、<strong>その会社の業務に合わせて、必要な項目だけを並べる</strong>作り方です。たとえば「お知らせ」「営業日」「施工事例」の3つだけが並ぶ画面にすれば、迷わず使えます。そのかわり、画面を設計する分、制作の費用と期間がかかります。</p>
+<ul>
+<li><strong>手早く始めたい、機能は一般的なもので足りる</strong> → WordPressなどの既存の仕組み</li>
+<li><strong>更新する項目が決まっている、予約や業務管理とつなげたい</strong> → 業務に合わせた管理画面</li>
+</ul>
+<p>どちらが正解というわけではなく、更新する人の慣れと、続けていく手間で選ぶのが現実的です。WordPressを使っている場合は、更新の進め方を<a href="/blog/wordpress-update-how-to.html">WordPressの更新方法</a>で確認できます。</p>
+
+<h2>作る前に決めておきたい4つのこと</h2>
+<ol>
+<li><strong>誰が更新するのか</strong>：社長ひとりか、複数のスタッフか。人数によって、権限（見るだけ・書き換えられる）の分け方が変わります。</li>
+<li><strong>何を更新するのか</strong>：お知らせ、営業日、料金、写真など。多すぎると画面が複雑になるので、まず「一番よく変える3つ」から考えます。</li>
+<li><strong>どのくらいの頻度か</strong>：毎週か、年に数回か。頻度が高いほど、管理画面の価値が上がります。</li>
+<li><strong>公開前の確認をどうするか</strong>：書いてすぐ公開するのか、確認してから公開するのか。誤字や間違った日付を防ぐための決めごとです。</li>
+</ol>
+<p>打ち合わせでは、今使っているお知らせの文面や、更新したい箇所のスクリーンショットがあると、画面のイメージが共有しやすくなります。</p>
+
+<h2>管理画面を付けたあとの注意点</h2>
+<p>管理画面は便利な反面、「ログインできる入り口」が増えることでもあります。長く安全に使うために、次の点を確認しておきましょう。</p>
+<ul>
+<li>パスワードを使い回さない。できれば二段階認証も使う（<a href="/blog/admin-password-two-factor-website.html">管理画面パスワードと二段階認証</a>）</li>
+<li>辞めたスタッフのアカウントを残さない</li>
+<li>書き換えを間違えたときに戻せるよう、バックアップの取り方を決めておく（<a href="/blog/website-backup-basics.html">ホームページのバックアップとは</a>）</li>
+<li>使っているソフトや、サーバーの設定を最新に保つ</li>
+</ul>
+<p>いまの運用に不安があるときは、無料の<a href="/tools/security-check.html">ホームページのセキュリティチェック</a>で、12の質問から現状を確かめられます。入力内容は端末の中だけで処理され、送信されません。簡易チェックなので、安全を保証するものではありません。公開後の保守の考え方は、<a href="/blog/website-maintenance-necessity-cost.html">ホームページの保守は必要？</a>にまとめています。</p>
+
+<h2>まとめ：まず「今、頼んでいる更新」を書き出す</h2>
+<p>管理画面は、「自分で更新したい作業」がはっきりしているほど、使いやすいものになります。最初の一歩は、この半年に制作会社へ頼んだ、または頼みたかった更新を、紙に書き出してみることです。その中に、毎月のように出てくるものがあれば、管理画面を検討する価値があります。</p>
+<p>Kairos は、愛知県海部郡蟹江町を拠点に、コーポレートサイトの制作（管理画面を付ける場合は +5万円〜）と、予約・会員・業務管理などのシステム制作、公開後の保守を行っています（<a href="/corporate.html">コーポレートサイト</a>、<a href="/system.html">システム開発</a>）。蟹江町や近隣の方は、対面での相談もできます（<a href="/area-kanie.html">蟹江町のホームページ制作</a>）。ヒアリングとお見積りは無料ですので、更新したい内容のメモを見せるだけでもお気軽にご相談ください（<a href="/index.html#contact">お問い合わせ</a>）。</p>
+  </div>
+</section>
+<section class="blk">
+  <div class="wrap faq">
+    <p class="eyebrow">FAQ</p>
+    <h2 class="h2">よくあるご質問</h2>
+    <details><summary>管理画面があれば、ホームページの内容は全部自分で変えられますか？</summary><p>管理画面で変えられるのは、あらかじめ「ここは自分で更新する」と決めた部分です。お知らせ、営業日、料金表などを対象にするのが一般的で、全体のデザインや構成の変更は、別途の修正になることがあります。</p></details><details><summary>管理画面は、パソコンが苦手でも使えますか？</summary><p>更新する項目を絞り、入力欄とボタンだけの分かりやすい画面にすれば、使いやすくできます。作る前に、誰がどんな更新をするのかを伝えておくと、画面の作りに反映できます。</p></details><details><summary>管理画面を付けると、セキュリティが心配になりませんか？</summary><p>ログインできる画面が増える分、パスワードの管理や更新、バックアップの確認が大切になります。長く安全に使うには、公開後の保守とあわせて考えるのがおすすめです。</p></details>
+  </div>
+</section>
+<section class="blk" style="background:var(--bg)">
+  <div class="wrap">
+    <p class="eyebrow">Related</p>
+    <h2 class="h2">あわせて読みたい</h2>
+    <ul class="plist"><li><div class="m">2026年11月27日<b>システム開発</b></div><a class="t" href="/blog/reservation-system-choose-saas-or-custom.html">予約システムは既製サービスか、オリジナル開発か？小さな会社の選び方</a></li><li><div class="m">2026年12月18日<b>セキュリティ</b></div><a class="t" href="/blog/ssl-certificate-revocation-december-19-2026.html">SSL証明書の失効（12月19日）｜ホームページの確認と入れ替え</a></li><li><div class="m">2026年12月16日<b>ホームページ制作</b></div><a class="t" href="/blog/website-renewal-timing-signs.html">ホームページはいつ作り直す？リニューアルの時期を見極める6つのサイン</a></li></ul>
+    <p class="note"><a href="/blog/">ブログの一覧へ</a></p>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap">
+    <p>ホームページやシステムのお困りごとを、お聞かせください。<br>ヒアリングとお見積りは無料です。ご返信は通常2営業日以内です。</p>
+    <a href="https://lin.ee/SvN5SIm" target="_blank" rel="noopener" class="btn">LINEで相談する →</a>
+    <p class="sub">フォームからのご相談は<a href="/index.html#contact">こちら</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-bottom">
+    <div class="footer-logo">Kairos <span>Web Production</span></div>
+    <nav class="footer-nav">
+      <a href="/lp.html">サイト（LP）制作</a><a href="/corporate.html">コーポレートサイト</a><a href="/ec.html">EC（ネットショップ）</a><a href="/system.html">システム開発</a>
+    <a href="/blog/">ブログ</a>
+    <a href="/tools/">セキュリティ診断</a>
+    </nav>
+    <span class="footer-copy">© 2026 Kairos Web Production.</span>
+  </div>
+</footer>
+<script>function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}</script>
+</body>
+</html>
