@@ -40,6 +40,7 @@
 
 ## ブログ
 - [Kairos ブログ](https://kairos-web.jp/blog/): ホームページ制作・システム開発・SEO・セキュリティ・業務効率化の話題。出典を確かめて公開しています
+- [PHPの脆弱性（2026年12月）｜年末の休み前に版の再確認を](https://kairos-web.jp/blog/php-security-release-december-2026.html): 2026年12月17日公開のPHPのセキュリティ修正を、IPAとphp.netの情報で解説。修正版の番号、PHP 8.2のサポート終了、年末の休み前に確認したいことを整理しました。
 - [ホームページの管理画面とは？お知らせを自分で更新できる仕組みの考え方](https://kairos-web.jp/blog/website-admin-panel-self-update.html): お知らせや営業日の変更を、そのたびに制作会社へ頼むのは大変です。ホームページの管理画面とは何か、WordPressとの違い、作る前に決めること、運用の注意点を整理しました。
 - [SSL証明書の失効（12月19日）｜ホームページの確認と入れ替え](https://kairos-web.jp/blog/ssl-certificate-revocation-december-19-2026.html): セコム系とJPRSのSSLサーバー証明書の一部が2026年12月19日に失効します。対象の条件、自社のホームページの確かめ方、担当者に頼むことを、公式発表をもとに解説します。
 - [ホームページはいつ作り直す？リニューアルの時期を見極める6つのサイン](https://kairos-web.jp/blog/website-renewal-timing-signs.html): ホームページのリニューアルは何年ごとにするべきか。スマホで見づらい、更新できない、古いPHPが動いているなど、作り直すかどうかを判断する6つのサインと、修正で済ませる場合の考え方、進め方をまとめます。
@@ -54,7 +55,6 @@
 - [PHPの脆弱性（2026年11月）｜10月に更新した方も版の再確認を](https://kairos-web.jp/blog/php-security-release-november-2026.html): 2026年11月に公開されたPHPのセキュリティ修正を、IPAとphp.netの情報をもとに解説。修正版の番号、10月に更新した場合の考え方、すぐに更新できないときの相談の仕方を整理しました。
 - [Excelや紙の管理が限界かも？業務管理システムに移す判断の目安](https://kairos-web.jp/blog/excel-to-business-system-signs.html): 予約・顧客・案件の管理をExcelや紙で続けて、ミスや二重入力が増えていませんか。業務管理システムに移すべきサインと、作る前に決めること、費用の考え方を整理しました。
 - [ホームページが見られない・表示されないときの原因と確認順](https://kairos-web.jp/blog/website-not-showing-causes-checklist.html): 自社のホームページが急に開かない、エラーが出るときに、慌てず順番に確認するための手順です。主な原因の見分け方、連絡先、日頃の備え、お客様へのお知らせの出し方を解説します。
-- [LP・コーポレートサイト・ECサイトの違いは？ホームページの種類と選び方](https://kairos-web.jp/blog/lp-corporate-ec-difference.html): ホームページ制作で迷いやすい、LP（ランディングページ）・コーポレートサイト・ECサイトの違いを、目的別に整理しました。どれを作ればよいか、判断の目安と費用感の考え方も紹介します。
 
 ## 問い合わせ
 - 公式LINE: https://lin.ee/SvN5SIm
