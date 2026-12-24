@@ -5,7 +5,15 @@
   <link>https://kairos-web.jp/blog/</link>
   <description>ホームページ制作・システム開発・セキュリティなどの話題</description>
   <language>ja</language>
-  <lastBuildDate>Wed, 23 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0900</lastBuildDate>
+  <item>
+    <title>Movable Typeに追加の脆弱性（12月22日公表）｜更新済みでも版の確認を</title>
+    <link>https://kairos-web.jp/blog/movable-type-second-update-december-2026.html</link>
+    <guid isPermaLink="true">https://kairos-web.jp/blog/movable-type-second-update-december-2026.html</guid>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <category>セキュリティ</category>
+    <description>2026年12月22日に公表されたMovable Typeの新しい脆弱性を解説。12月1日の修正版に更新した方も対象です。影響を受ける版、修正版、すぐ更新できないときの対処をまとめます。</description>
+  </item>
   <item>
     <title>PHPの脆弱性（2026年12月）｜年末の休み前に版の再確認を</title>
     <link>https://kairos-web.jp/blog/php-security-release-december-2026.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Mon, 09 Nov 2026 09:00:00 +0900</pubDate>
     <category>ニュース解説</category>
     <description>IPAの「中小企業の情報セキュリティ対策ガイドライン」第4.0版で、バックアップが加わり6か条に。自社診断に追加された「ウェブサイトを安全に運用する」の見方を、やさしく整理します。</description>
-  </item>
-  <item>
-    <title>信金システム障害（11/6）を整理｜サイバー攻撃ではない、それでも備えたいこと</title>
-    <link>https://kairos-web.jp/blog/shinkin-system-outage-prepare.html</link>
-    <guid isPermaLink="true">https://kairos-web.jp/blog/shinkin-system-outage-prepare.html</guid>
-    <pubDate>Sun, 08 Nov 2026 09:00:00 +0900</pubDate>
-    <category>ニュース解説</category>
-    <description>2026年11月6日に西日本の128信用金庫で起きたシステム障害を、報道と発表の範囲で整理します。サイバー攻撃ではないと説明された一方、会社が備えておきたいことを、一般的な例でまとめます。</description>
   </item>
 </channel>
 </rss>
